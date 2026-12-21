@@ -88,6 +88,7 @@
 - 375g warm water
 - 10g salt
 - 500g flour
+- Rice flour, for dusting
 
 **Pizza Sauce**
 - 6 oz tomato paste
@@ -114,7 +115,7 @@
 5. Bake
    1. Preheat the oven to 450°F with a baking stone in the upper third.
    2. Split the dough in 2.
-   3. Stretch each piece into a round on floured parchment, keeping the air pockets.
+   3. Stretch each piece into a round on parchment dusted with rice flour, keeping the air pockets.
    4. Add toppings.
    5. Slide the pizza, still on its parchment, onto the stone.
    6. Bake for 25 minutes.
@@ -131,6 +132,7 @@
 - 100g active starter
 - 375g warm water
 - 10g salt
+- Rice flour, for dusting
 
 **Directions**
 1. Make dough
@@ -148,7 +150,7 @@
    1. Turn the dough out of the bowl.
    2. Stretch, fold, and round it out.
 5. Cold proof
-   1. Flour the proofing basket and add the dough.
+   1. Dust the proofing basket with rice flour and add the dough.
    2. Cover with a wet tea towel.
    3. Cold proof in the fridge for 12 hours.
 6. Bake
