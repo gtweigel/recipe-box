@@ -52,7 +52,7 @@ h2{font-size:15px;font-weight:700;color:var(--mute);margin:0}
 .cats::-webkit-scrollbar{display:none}
 @media(min-width:780px){.cats{flex-wrap:wrap;overflow:visible}}
 .cats a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:99px;background:var(--soft);min-height:40px;display:flex;align-items:center}
-section.cat{padding-top:22px}
+section.cat{padding-top:36px}
 .list{list-style:none;margin:6px 0 0;padding:0}
 .list a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:20px;min-height:52px}
 .list small{color:var(--mute);font-size:14px;flex:none}
@@ -64,8 +64,8 @@ section.cat{padding-top:22px}
 .seg{display:flex;background:var(--soft);border-radius:10px;padding:3px}
 .seg button{border:0;background:none;padding:6px 12px;border-radius:8px;font-size:15px;min-height:38px;color:var(--mute)}
 .seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgb(0 0 0 / .12)}
-.head{padding:22px 0 6px}
-.head .kicker{color:var(--mute);font-size:15px;margin:0 0 6px}
+.head{padding:32px 0 8px}
+.head .kicker{color:var(--mute);font-size:15px;letter-spacing:.04em;margin:0 0 8px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:12px;font-size:15px;color:var(--mute)}
 .meta button{border:0;background:none;padding:6px 0;color:var(--acc);font-size:15px;min-height:36px}
 #wake{border:0;background:var(--soft);border-radius:10px;min-height:44px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--mute)}
@@ -74,11 +74,12 @@ section.cat{padding-top:22px}
 @media(max-width:359px){#wake span{display:none}#wake{padding:0 10px}}
 .cols{display:grid;gap:8px 48px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:780px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
-.cols h2,section.cat h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);padding:30px 0 8px;border-bottom:2px solid var(--acc)}
-section.cat h2{padding-top:8px}
-.cols h3{font-size:20px;margin:26px 0 2px;font-weight:700}
+.cols h2,section.cat h2{font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);padding:40px 0 10px;border-bottom:2px solid var(--acc)}
+section.cat h2{padding-top:0}
+.cols h3{font-size:23px;line-height:1.2;margin:34px 0 6px;font-weight:700}
+.cols h2 + div > h3:first-child{margin-top:20px}
 .ing,.steps{list-style:none;margin:0;padding:0}
-.ing li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.ing li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
 .tick{flex:none;align-self:flex-start;position:relative;display:grid;place-items:center;padding:0;border:2px solid var(--line);border-radius:50%;background:none;color:var(--acc);font-weight:700;line-height:1}
 .tick::after{content:"";position:absolute;inset:-9px}
 .tick svg{width:15px;height:15px}
@@ -90,10 +91,12 @@ section.cat h2{padding-top:8px}
 .ing .amt .est{font-weight:400;color:var(--mute)}
 .ing .nm{flex:1}
 .note{font-size:14px;color:var(--mute);margin:10px 0 0}
-.steps li{display:flex;gap:12px;padding:10px 12px;margin:0 -12px;border-radius:10px}
-.steps .n{width:30px;height:auto;font-size:15px;border:0;border-radius:0;line-height:27px}
-.steps li.d1{padding-left:54px;padding-top:4px}
-.steps li.d2{padding-left:90px;padding-top:4px}
+.steps li{display:flex;gap:12px;padding:4px 0 6px;line-height:1.55}
+.steps li.top{padding-top:18px;font-size:19px}
+.steps li.top ~ li.top{border-top:1px solid var(--line);margin-top:12px}
+.steps .n{width:30px;height:auto;font-size:17px;border:0;border-radius:0;line-height:29px}
+.steps li.d1{padding-left:42px}
+.steps li.d2{padding-left:78px}
 .steps li.d1 .n,.steps li.d2 .n{width:24px;height:auto;font-size:13px;font-weight:400;color:var(--mute);margin-top:1px}
 .steps li.d1 .n[aria-checked=true],.steps li.d2 .n[aria-checked=true]{color:var(--bg)}
 .steps b{font-weight:700}
@@ -331,7 +334,7 @@ function renderRecipe(){
   $('gnote').textContent = grams ? '~ means estimated from standard cup weights. Butter and spoon amounts stay as volume.' : '~ means estimated from the gram weights. Weigh when you can.';
   let s = 0, nowSet = false;
   $('r-dir').innerHTML = r.dir.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="steps">' + g.steps.map(st => {
-    const cls = st.d ? 'd' + st.d : '';
+    const cls = st.d ? 'd' + st.d : 'top';
     const n = st.d ? (st.n ? st.n + '.' : '•') : st.n + '.';
     return `<li class="${cls}"><span class="tick n">${esc(n)}</span><span>${stepHTML(st.t)}</span></li>`;
   }).join('') + '</ul>').join('');
