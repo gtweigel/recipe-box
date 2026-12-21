@@ -2,15 +2,15 @@
 
 ## Contents
 
-**Bread:** Banana Bread · Focaccia · Pizza Dough · Sourdough · Spinach & Feta Rolls
+**Bread:** Banana Bread · Focaccia · Pizza Dough · Sourdough Bread · Spinach & Feta Rolls
 
-**Breakfast:** Blueberry Muffins | GF · Cinnamon Rolls · Pancakes · Waffles · Waffles | GF
+**Breakfast:** Almond Flour Waffles | GF · Blueberry Muffins | GF · Chocolate Chip Pancakes · Cinnamon Rolls · Sourdough Waffles
 
-**Cakes & pies:** Bourbon Brûlée Pumpkin Pie · Chocolate Orange Olive Oil · Cinnamon Sugar Apple Cake · Flourless Chocolate Cake · Pumpkin Olive Oil
+**Cakes & pies:** Bourbon Brûlée Pumpkin Pie · Chocolate Orange Olive Oil Cake · Cinnamon Sugar Apple Cake · Flourless Chocolate Cake · Pumpkin Olive Oil Cake
 
-**Cookies:** Chocolate Chip · Lemon Turmeric Crinkle · Mint Chocolate Crinkle · Pumpkin Chocolate Chip
+**Cookies:** Chocolate Chip Cookies · Lemon Turmeric Crinkle Cookies · Mint Chocolate Crinkle Cookies · Pumpkin Chocolate Chip Cookies
 
-**Ice cream:** Lemon Gingersnap · Chocolate
+**Ice cream:** Chocolate Ice Cream · Lemon Gingersnap Ice Cream
 
 **Sauces & oils:** Chili Oil
 
@@ -18,9 +18,9 @@
 
 **Snacks:** Cheese Crackers
 
-**Sweets & treats:** Brownies · Chia Jam · Nut Butter Balls · Pecan Bars | GF · Perfect Bars | GF
+**Sweets & treats:** Chia Jam · Maple Pecan Bars | GF · Nut Butter Balls · Olive Oil Brownies · Peanut Butter Protein Bars | GF
 
-**Savory:** Beef Stew · Carrot and Red Lentil Soup · Coconut Tandoori Chicken · Baked Feta & Cherry Tomato Pasta · White Bean & Bacon Pasta
+**Savory:** Baked Feta Pasta · Beef Stew · Carrot & Red Lentil Soup · Coconut Tandoori Chicken · White Bean & Bacon Pasta
 
 ---
 
@@ -34,21 +34,21 @@
 - 1 tsp baking powder
 - 1½ tsp cinnamon
 - ¼ tsp salt
-- ½ cup (~85g) chocolate chips
-- 2 bananas
-- 2 eggs
 - ½ cup butter
+- 2 bananas, mashed
+- 2 eggs
 - 1 tsp vanilla extract
+- ½ cup (~85g) chocolate chips
 
 **Directions**
-1. Preheat the oven to 350°F. Grease a loaf pan or 10-inch square pan and set aside.
-2. In a large bowl, whisk the almond flour, sugar, baking powder, cinnamon, and salt.
-3. In a separate bowl, melt butter. Mash and add bananas, eggs, and vanilla and whisk together.
-4. Add chocolate chips.
-5. Combine wet to the dry mixture and mix until fully incorporated.
+1. Preheat the oven to 350°F. Grease a loaf pan or 10" square pan.
+2. Whisk the almond flour, sugar, baking powder, cinnamon, and salt in a large bowl.
+3. Melt the butter in a separate bowl. Whisk in the bananas, eggs, and vanilla.
+4. Stir the chocolate chips into the wet mixture.
+5. Add the wet mixture to the dry and mix until fully combined.
 6. Bake for 45 minutes, until a toothpick comes out clean.
-   1. If square pan, start checking at 25 minutes.
-7. Let cool in the pan for 10 minutes, then cool on a wire rack.
+   1. If using the square pan, start checking at 25 minutes.
+7. Cool in the pan for 10 minutes, then on a wire rack.
 
 ## Focaccia
 
@@ -59,24 +59,27 @@
 - 625g flour
 - 17g salt
 - Olive oil
+- Butter, for the pan
+- Spices, to taste
 
 **Directions**
-1. Whisk water, honey, and yeast in a bowl.
-   1. Let sit for 10 minutes.
-2. Mix in sifted flour and salt to form a shaggy dough.
-3. Pour olive oil over the dough and cover.
-   1. Let rise until doubled in size, 2+ hours.
-4. Generously butter a 13x9" baking pan.
-   1. Pour ~1 Tbsp olive oil into the center of the pan.
-5. Keeping the dough in the bowl and using a fork in each hand, gather up edges of dough and lift up and over into the center of the bowl.
-   1. Repeat 3-4 times.
-6. Transfer dough to the baking pan.
+1. Make dough
+   1. Whisk the water, honey, and yeast in a large bowl. Let sit for 10 minutes.
+   2. Sift in the flour, add the salt, and mix into a shaggy dough.
+2. First rise
+   1. Pour olive oil over the dough and cover.
+   2. Let rise until doubled in size, 2+ hours.
+3. Fold and pan
+   1. Generously butter a 13x9" pan. Pour ~1 Tbsp olive oil into the center.
+   2. With a fork in each hand, lift the edges of the dough up and over into the center of the bowl. Repeat 3-4 times.
+   3. Transfer the dough to the pan.
+4. Second rise
    1. Let rise, uncovered, until doubled in size, 2+ hours.
-7. Preheat the oven to 450°F.
-8. Gently stretch out dough to fill the baking pan.
-   1. Dimple focaccia.
-9. Drizzle ~1 Tbsp olive oil and spices to taste.
-10. Bake for 20 minutes.
+5. Bake
+   1. Preheat the oven to 450°F.
+   2. Gently stretch the dough to fill the pan, then dimple it.
+   3. Drizzle with ~1 Tbsp olive oil and sprinkle with spices.
+   4. Bake for 20 minutes.
 
 ## Pizza Dough
 
@@ -93,30 +96,33 @@
 - ¼ cup (~60g) water
 
 **Directions**
-1. Make Dough
-   1. Mix starter, water, and salt.
-   2. Mix in flour.
+1. Make dough
+   1. Mix the starter, water, and salt.
+   2. Mix in the flour.
 2. Stretch and fold
-   1. Let rest for 30 minutes, then stretch and fold in the bowl. Repeat 3 more times.
-3. Proof (bulk fermentation)
+   1. Rest for 30 minutes.
+   2. Stretch and fold in the bowl.
+   3. Repeat 3 more times.
+3. Bulk proof
    1. Proof until increased in volume by 50%.
 4. Cold proof
-   1. Roll into a ball.
-   2. Transfer to a quart container and cover with towel.
-      1. Transfer the remaining dough to the freezer.
-   3. Cold proof for an additional 12 hours (as little as 6, as much as 3 days).
+   1. Divide the dough in half.
+   2. Roll one half into a ball and put it in a quart container. Cover with a towel.
+   3. Freeze the other half.
+   4. Cold proof for 12 hours.
+      1. Anywhere from 6 hours to 3 days works.
 5. Bake
-   1. Split dough into 2.
-   2. Preheat the oven to 450°F with a baking stone in the upper 3rd of the oven.
-   3. Place pizza on parchment and flour, and stretch the dough into a round, preserving air pockets.
-   4. Add desired toppings.
-   5. Transfer the pizza with parchment paper to the baking stone.
+   1. Preheat the oven to 450°F with a baking stone in the upper third.
+   2. Split the dough in 2.
+   3. Stretch each piece into a round on floured parchment, keeping the air pockets.
+   4. Add toppings.
+   5. Slide the pizza, still on its parchment, onto the stone.
    6. Bake for 25 minutes.
 
 **Pizza Sauce**
-6. Whisk tomato paste, olive oil, spices, and water until smooth.
+6. Whisk the tomato paste, olive oil, spices, and water until smooth.
 
-## Sourdough
+## Sourdough Bread
 
 **Ingredients**
 - 500g flour
@@ -128,61 +134,79 @@
 
 **Directions**
 1. Make dough
-   1. In a medium bowl, combine flour and seeds, then whisk.
-   2. In a large bowl, combine starter, water, and salt, then stir.
-   3. Add dry ingredients to wet. Mix until combined.
+   1. Whisk the flour and seeds in a medium bowl.
+   2. Stir the starter, water, and salt in a large bowl.
+   3. Add the dry ingredients to the wet. Mix until combined.
 2. Stretch and fold
    1. Proof at 80°F for 30 minutes.
-      1. To get 80°F: turn the oven on 'warming' for 1 minute. Turn the oven light on.
+      1. To get 80°F: turn the oven on 'warming' for 1 minute, then turn the oven light on.
    2. Stretch and fold.
    3. Repeat 3 more times.
-3. Proof
-   1. Proof at 80°F until doubled in volume. Roughly 6+ hours.
-4. Stretch, fold, and round out
-   1. Remove from the bowl.
-   2. Stretch, fold, and round out.
+3. Bulk proof
+   1. Proof at 80°F until doubled in volume, roughly 6+ hours.
+4. Shape
+   1. Turn the dough out of the bowl.
+   2. Stretch, fold, and round it out.
 5. Cold proof
-   1. Flour proofing basket and add dough.
+   1. Flour the proofing basket and add the dough.
    2. Cover with a wet tea towel.
-   3. Cold proof for 12 hours.
+   3. Cold proof in the fridge for 12 hours.
 6. Bake
    1. Preheat the oven to 450°F.
    2. Move the dough to a bread pan lined with parchment.
    3. Score.
    4. Bake covered for 37 minutes.
-   5. Reduce heat to 400°F.
-   6. Bake uncovered for 17 minutes.
-   7. Remove from the bread pan.
-   8. Cool for 1 hour before serving.
+   5. Uncover, reduce the heat to 400°F, and bake for 17 minutes.
+   6. Remove from the pan. Cool for 1 hour before slicing.
 
 ## Spinach & Feta Rolls
 
 **Ingredients**
-- 1 sheet puff pastry
-- 3 cups spinach
 - 1 shallot (or ½ onion)
 - 3 garlic cloves
-- Mixed herbs, salt & pepper
+- 3 cups spinach
+- Mixed herbs, salt, and pepper
 - ½ cup (~120g) water
 - 1 cup feta
 - ½ cup (~55g) mozzarella
-- 1 egg (separated)
+- 1 egg, separated
+- 1 sheet puff pastry
 - 1 tsp milk
 - Sesame seeds or everything seasoning
 
 **Directions**
-1. Preheat oven to 350°F.
-2. Fry onion and garlic for a few minutes till tender.
-3. Add in spinach, herbs, salt and pepper and the water and fry until the water has evaporated.
-4. Once cooled, add in the cheese and egg white and mix well.
-5. Spread the mixed filling over the pastry sheet and roll it up, flatten slightly and slice 1"+ wide.
-6. Brush with egg yolk mixed with a tsp of milk, add sesame seeds or everything seasoning.
-7. Bake for 32+ minutes.
-8. Let cool for 5-10 minutes.
+1. Preheat the oven to 350°F.
+2. Fry the shallot and garlic until tender, a few minutes.
+3. Add the spinach, herbs, salt, pepper, and water. Cook until the water has evaporated.
+4. Let cool, then mix in the feta, mozzarella, and egg white.
+5. Spread the filling over the puff pastry and roll it up.
+6. Flatten slightly and slice into 1"+ rolls.
+7. Brush with the egg yolk mixed with the milk. Sprinkle with sesame seeds or everything seasoning.
+8. Bake for 32+ minutes.
+9. Cool for 5-10 minutes.
 
 ---
 
 # Breakfast
+
+## Almond Flour Waffles | GF
+
+**Ingredients**
+- 3 eggs
+- ½ cup (~115g) milk
+- 1 Tbsp maple syrup
+- 2 Tbsp oil
+- 2 tsp vanilla extract
+- 2 cups (~190g) almond flour
+- 2 tsp baking powder
+- 1 tsp cinnamon
+- ½ tsp salt
+
+**Directions**
+1. Preheat the waffle iron to medium-high and spray it with cooking spray.
+2. Whisk the eggs, milk, maple syrup, oil, and vanilla in a medium bowl.
+3. Add the almond flour, baking powder, cinnamon, and salt. Stir until just combined.
+4. Cook ¼+ cup of batter per waffle on medium.
 
 ## Blueberry Muffins | GF
 
@@ -198,15 +222,36 @@
 - 2 Tbsp brown sugar, for topping
 
 **Directions**
-1. Preheat the oven to 325°F.
-2. Line a 12-count muffin tin with muffin liners.
-3. In a large mixing bowl, add the almond flour, baking soda, and salt and mix well.
-4. Add eggs, honey, melted butter, and milk, and mix well.
-5. Fold through the blueberries.
-6. Evenly distribute the batter.
-7. Sprinkle brown sugar over the tops.
-8. Bake for 25 minutes.
-9. Let cool for 5 minutes before carefully transferring to a wire rack.
+1. Preheat the oven to 325°F. Line a 12-cup muffin tin with liners.
+2. Mix the almond flour, baking soda, and salt in a large bowl.
+3. Add the eggs, honey, butter, and milk. Mix well.
+4. Fold in the blueberries.
+5. Divide the batter evenly among the liners.
+6. Sprinkle the brown sugar over the tops.
+7. Bake for 25 minutes.
+8. Cool in the tin for 5 minutes, then carefully move to a wire rack.
+
+## Chocolate Chip Pancakes
+
+**Ingredients**
+- 2 cups (~240g) flour
+- 2 tsp baking powder
+- 1 tsp baking soda
+- 2 Tbsp sugar
+- 1 tsp salt
+- 1 cup (~170g) chocolate chips
+- 1 cup (~225g) milk
+- 1 cup (~235g) water
+- 1 tsp vanilla extract
+- 2 eggs
+- 2 Tbsp butter, melted
+
+**Directions**
+1. Whisk the flour, baking powder, baking soda, sugar, and salt in a large bowl.
+2. Stir in the chocolate chips.
+3. Whisk the milk, water, vanilla, eggs, and butter in another bowl.
+4. Add the dry ingredients to the wet and mix well.
+5. Cook ¼ cup of batter at a time over medium heat (350°F) until bubbles form, then flip.
 
 ## Cinnamon Rolls
 
@@ -232,53 +277,34 @@
 - 1 tsp vanilla extract
 
 **Directions**
-1. Whisk the flour, sugar, and salt together in a large bowl.
-2. Combine and heat the milk and butter.
-   1. Heat until the butter has melted and warm to the touch (110°F).
-3. Whisk in the yeast until it has dissolved, wait for 10 minutes.
-4. Pour wet mixture and egg into the dry ingredients.
-   1. Mix until a soft dough forms with a paddle attachment on medium speed.
-5. Transfer dough to a lightly floured surface. Knead for 3+ minutes with floured hands.
-6. Place in a lightly greased bowl, cover loosely, and rest for 10 minutes.
-7. Roll the dough out in a 14×8" rectangle.
-   1. Spread the softened butter on top.
-8. Mix the cinnamon and brown sugar and sprinkle on the dough.
-   1. Sprinkle the nuts on top.
-9. Roll up the dough to make a 14" log.
-   1. Cut into 10–12 even rolls and arrange in a lightly greased 9" or 10" pan.
-10. Cover the rolls in plastic wrap and place in the refrigerator overnight.
-    1. Before baking the next day, allow the rolls to rest at room temp (covered) for 1 hour.
-11. Preheat the oven to 375°F.
-12. Bake for 25+ minutes, or until lightly browned.
-13. Remove from the oven and cool.
-14. In a medium bowl using a paddle attachment, beat the cream cheese on high speed until smooth and creamy.
-15. Add the butter and beat until smooth.
-16. Beat in the confectioners' sugar and vanilla until combined.
-17. Spread the icing over the warm rolls.
+1. Make dough
+   1. Whisk the flour, sugar, and salt in a large bowl.
+   2. Heat the milk and butter until the butter melts and it's warm to the touch (110°F).
+   3. Whisk in the yeast until dissolved. Let sit for 10 minutes.
+   4. Add the milk mixture and egg to the dry ingredients. Mix with the paddle on medium until a soft dough forms.
+   5. Turn out onto a lightly floured surface. Knead with floured hands for 3+ minutes.
+   6. Place in a lightly greased bowl, cover loosely, and rest for 10 minutes.
+2. Fill and shape
+   1. Roll the dough into a 14x8" rectangle.
+   2. Spread the soft butter over the dough.
+   3. Mix the brown sugar and cinnamon and sprinkle over the butter. Sprinkle the nuts on top.
+   4. Roll up into a 14" log.
+   5. Cut into 10-12 even rolls. Arrange in a lightly greased 9" or 10" pan.
+3. Overnight proof
+   1. Cover with plastic wrap and refrigerate overnight.
+   2. The next day, let the rolls sit at room temp, covered, for 1 hour.
+4. Bake
+   1. Preheat the oven to 375°F.
+   2. Bake for 25+ minutes, until lightly browned.
+   3. Let cool while you make the icing.
 
-## Pancakes
+**Cream Cheese Icing**
+5. Beat the cream cheese with the paddle on high until smooth and creamy.
+6. Add the butter and beat until smooth.
+7. Beat in the powdered sugar and vanilla until combined.
+8. Spread the icing over the warm rolls.
 
-**Ingredients**
-- 2 cups (~240g) flour
-- 2 tsp baking powder
-- 1 tsp baking soda
-- 2 Tbsp sugar
-- 1 tsp salt
-- 1 cup (~170g) chocolate chips
-- 1 cup (~225g) milk
-- 1 cup (~235g) water
-- 1 tsp vanilla extract
-- 2 eggs
-- 2 Tbsp butter
-
-**Directions**
-1. Whisk flour, baking powder, baking soda, sugar and salt.
-2. Mix in chocolate chips.
-3. Whisk milk, water, vanilla extract, eggs and butter.
-4. Combine dry ingredients to wet and mix well.
-5. Cook ¼ cup of mix at medium heat (350°F) until bubbles form, then flip.
-
-## Waffles
+## Sourdough Waffles
 
 **Ingredients**
 - 2 cups (~240g) flour
@@ -286,35 +312,16 @@
 - 1 tsp baking soda
 - 2 Tbsp sugar
 - 1 tsp salt
-- 1½ cups (~340g) milk
 - ½ cup sourdough starter (or ½ cup milk)
+- 1½ cups (~340g) milk
 - 2 eggs
-- 4 Tbsp butter
+- 4 Tbsp butter, melted
 
 **Directions**
-1. Whisk flour, baking powder, baking soda, sugar and salt.
-2. Melt butter. Mix sourdough starter, milk, eggs, and butter.
-3. Combine wet and dry ingredients and mix until just combined.
-4. Cook at medium heat.
-
-## Waffles | GF
-
-**Ingredients**
-- 3 eggs
-- ½ cup (~115g) milk
-- 1 Tbsp maple syrup
-- 2 Tbsp oil
-- 2 tsp vanilla extract
-- 2 cups (~190g) almond flour
-- 2 tsp baking powder
-- 1 tsp cinnamon
-- ½ tsp salt
-
-**Directions**
-1. Preheat waffle iron to medium-high heat and spray with cooking spray.
-2. Whisk together wet ingredients in a medium mixing bowl.
-3. Add dry ingredients and stir until just combined.
-4. Cook ¼+ cup per waffle over medium.
+1. Whisk the flour, baking powder, baking soda, sugar, and salt in a large bowl.
+2. Mix the starter, milk, eggs, and butter in another bowl.
+3. Add the wet ingredients to the dry and mix until just combined.
+4. Cook in the waffle iron on medium.
 
 ---
 
@@ -324,7 +331,7 @@
 
 **Crust**
 - 1½ cups crushed gingersnaps
-- 1½ cups (~150g) graham crackers
+- 1½ cups (~150g) graham cracker crumbs
 - ½ cup butter, melted
 
 **Filling**
@@ -345,32 +352,29 @@
 - ½ tsp vanilla
 
 **Directions**
-1. Preheat the oven to 350°F. Lightly coat a 9-inch deep-dish pie plate with cooking spray.
-2. In a medium bowl stir together gingersnap crumbs, graham cracker crumbs, and butter. Press mixture evenly onto bottom and up sides of prepared pie plate.
-3. Bake 8-10 minutes and cool on a wire rack.
-4. Decrease oven temperature to 325°F.
-5. In a large bowl whisk together pumpkin, ½ cup sugar, cinnamon, ginger, salt, and cloves.
-   1. Whisk in eggs.
-   2. Gradually stir in half-and-half until just combined.
-6. Place baked crust on oven rack; carefully pour filling into crust.
-7. Cover the edge of the pie loosely with foil.
-8. Bake 55-65 minutes or until filling is set.
-9. Remove foil.
-10. Cool on a wire rack for 1 hour.
-11. Chill, uncovered, for at least 2 hours.
-12. Remove pie from refrigerator 30 minutes before serving.
-    1. Re-cover the edge of pie with foil.
-    2. Right before serving, sprinkle 1 Tbsp of the remaining sugar over the pie.
-    3. Use a culinary torch to melt and brown the sugar.
-    4. Sprinkle the remaining 1 Tbsp sugar on top; torch a second time.
+1. Preheat the oven to 350°F. Lightly coat a 9" deep-dish pie plate with cooking spray.
+2. Stir the gingersnaps, graham cracker crumbs, and butter in a medium bowl.
+3. Press evenly onto the bottom and up the sides of the pie plate.
+4. Bake for 8-10 minutes. Cool on a wire rack.
+5. Lower the oven to 325°F.
+6. Whisk the pumpkin, ½ cup sugar, cinnamon, ginger, salt, and cloves in a large bowl.
+7. Whisk in the eggs, then gradually stir in the half-and-half until just combined.
+8. Set the crust on the oven rack and carefully pour in the filling.
+9. Cover the edge loosely with foil.
+10. Bake for 55-65 minutes, until the filling is set.
+11. Remove the foil. Cool on a wire rack for 1 hour.
+12. Chill, uncovered, for at least 2 hours.
+13. Take the pie out of the fridge 30 minutes before serving. Re-cover the edge with foil.
+14. Right before serving, sprinkle 1 Tbsp of the remaining sugar over the pie. Melt and brown it with the torch.
+15. Sprinkle on the last 1 Tbsp sugar and torch again.
 
 **Bourbon-Maple Whipped Cream**
-1. Combine ingredients, and beat with a mixer on medium until soft peaks form.
+16. Beat everything with a mixer on medium until soft peaks form.
 
-## Chocolate Orange Olive Oil
+## Chocolate Orange Olive Oil Cake
 
 **Cake**
-- 1 orange
+- 1 orange (zest and ½ cup juice)
 - ½ cup (110g) olive oil
 - 1½ cups (180g) flour
 - ⅔ cup (60g) cocoa powder
@@ -386,33 +390,24 @@
 - 2-4 Tbsp liquid (orange juice, milk, etc.)
 
 **Directions**
-1. Zest orange.
-2. Juice the orange.
-   1. ½ cup needed.
-3. Infuse olive oil
-   1. Use ¾+ of the zest.
-   2. Infuse for at least 1 hour.
-4. Preheat the oven to 350°F.
-5. Sift and whisk flour, cocoa powder, baking soda, and salt.
-6. Add chocolate chips.
-7. Add sugar, infused olive oil, orange juice, water, and apple cider vinegar.
-   1. Whisk until the batter is smooth with no lumps.
-8. Lightly grease a 9-inch round pan with olive oil. Place a parchment round in the bottom of the pan.
-   1. If mini bundts, brush with vegetable oil and add flour. Knock out excess flour. Fill ¾ full.
-9. Bake for 50 minutes.
+1. Zest and juice the orange. You need ½ cup juice.
+2. Infuse the olive oil with ¾+ of the zest for at least 1 hour. Save the rest of the zest for the glaze.
+3. Preheat the oven to 350°F. Lightly grease a 9" round pan with olive oil and line the bottom with a parchment round.
+   1. If mini bundts, brush with vegetable oil, dust with flour, and knock out the excess.
+4. Sift and whisk the flour, cocoa powder, baking soda, and salt.
+5. Stir in the chocolate chips.
+6. Add the sugar, infused olive oil, orange juice, water, and vinegar. Whisk until smooth with no lumps.
+7. Pour the batter into the pan.
+   1. If mini bundts, fill each ¾ full.
+8. Bake for 50 minutes.
    1. If mini bundts, bake for 16 minutes.
-10. Let cool in the pan for 10 minutes.
-    1. Flip onto a wire rack until cooled completely.
+9. Cool in the pan for 10 minutes, then flip onto a wire rack to cool completely.
 
 **Glaze**
-11. Sift the powdered sugar into a bowl.
-12. Add liquid.
-13. Add most of the remaining zest.
-14. Whisk into a glaze.
-    1. It should be thick, but spreadable.
-    2. Chill 20-30 minutes to set.
-15. Pour the glaze over the cake.
-    1. Decorate with remaining zest.
+10. Sift the powdered sugar into a bowl.
+11. Add the liquid and most of the remaining zest. Whisk into a thick but spreadable glaze.
+12. Chill for 20-30 minutes to set.
+13. Pour the glaze over the cake. Finish with the last of the zest.
 
 ## Cinnamon Sugar Apple Cake
 
@@ -433,11 +428,11 @@
 - 1 Tbsp butter, melted
 
 **Directions**
-1. Preheat oven to 325°F.
-2. Mix ingredients until just combined.
-3. Fold in apples.
-4. Pour batter into a buttered 9×13 pan.
-5. Combine Cinnamon Sugar Topping ingredients and spread evenly over the batter.
+1. Preheat the oven to 325°F. Butter a 13x9" pan.
+2. Mix all the cake ingredients except the apples until just combined.
+3. Fold in the apples.
+4. Pour the batter into the pan.
+5. Mix the topping ingredients and spread evenly over the batter.
 6. Bake for 45 minutes.
 
 ## Flourless Chocolate Cake
@@ -459,29 +454,24 @@
 
 **Directions**
 1. Preheat the oven to 375°F.
-2. Lightly grease 2 metal 8" round cake pans; cut a piece of parchment to fit, grease it, and lay it in the bottom of the pan.
-3. Put the chocolate and butter in a microwave-safe bowl, and heat in 30 second increments until the butter is melted and the chips are soft.
-   1. Stir until the chips melt, reheating briefly if necessary.
-   2. Transfer the melted chocolate/butter to a mixing bowl.
-4. Stir in the sugar, salt, espresso powder, and vanilla.
-5. Add the eggs, beating briefly until smooth.
-6. Add the cocoa powder, and mix just to combine.
-7. Spoon the batter into the prepared pans.
-8. Bake for 25 minutes.
-   1. It should register at least 200°F on a thermometer.
-9. Remove from the oven, and cool it in the pan for 5 minutes.
-10. Loosen the edges and turn it out onto a serving plate.
-    1. Allow the cake to cool completely before glazing.
+2. Lightly grease two 8" round metal cake pans. Line the bottoms with greased parchment.
+3. Microwave the chocolate chips and butter in 30-second bursts until the butter melts and the chips soften.
+4. Stir until the chips melt, reheating briefly if needed. Transfer to a mixing bowl.
+5. Stir in the sugar, salt, espresso powder, and vanilla.
+6. Add the eggs and beat briefly until smooth.
+7. Add the cocoa and mix just to combine.
+8. Spoon the batter into the pans.
+9. Bake for 25 minutes, until the center reads at least 200°F.
+10. Cool in the pans for 5 minutes.
+11. Loosen the edges and turn the cakes out onto a serving plate. Cool completely before filling.
 
 **Filling & Glaze**
-11. Place the chocolate and cream in a heatproof bowl. Microwave in 30 second increments until just starting to melt.
-12. Stir at first slowly, then more vigorously.
-    1. Let sit for a few minutes to cool slightly.
-13. Add the jam to the bottom cake, cover with top cake.
-14. Spoon the glaze over the cake, spreading it to drip over the sides a bit.
-    1. Allow the glaze to set before serving.
+12. Microwave the chocolate chips and cream in a heatproof bowl in 30-second bursts until just starting to melt.
+13. Stir slowly at first, then more vigorously. Let cool for a few minutes.
+14. Spread the jam on the bottom cake and set the top cake on it.
+15. Spoon the glaze over the cake so it drips down the sides a bit. Let it set before serving.
 
-## Pumpkin Olive Oil
+## Pumpkin Olive Oil Cake
 
 **Cake**
 - 1 cup (~120g) flour
@@ -492,48 +482,46 @@
 - ¼ tsp nutmeg
 - ¼ tsp allspice
 - ½ tsp salt
+- ½ cup (~100g) sugar
+- ¼ cup (~55g) brown sugar
 - ½ cup (~110g) olive oil
 - 1 cup (~225g) pumpkin puree
 - 2 eggs
 - 1 tsp vanilla extract
-- ½ cup (~100g) sugar
-- ¼ cup (~55g) brown sugar
 
 **Cinnamon Cream Cheese Frosting**
-- ¼ cup butter
-- 4 oz cream cheese
 - 2 cups (~240g) powdered sugar
 - ¾ tsp cinnamon
+- ¼ cup butter
+- 4 oz cream cheese
 - ½ tsp vanilla extract
 - ¼ tsp salt
 
 **Directions**
-1. Preheat the oven to 350°F.
-2. Grease an 8 inch round pan. Line with a round of parchment paper. Grease the parchment paper.
-3. In a large bowl, whisk flour, baking powder, baking soda, cinnamon, ginger, nutmeg, allspice, and salt.
-4. In a medium bowl, whisk the sugars, olive oil, pumpkin puree, eggs, and vanilla extract.
-5. Combine wet ingredients into the dry ingredients and pour into the pan.
-6. Bake for 35-40 minutes.
-7. Place the pan on a wire rack. Allow to cool completely.
-8. Remove from pan.
+1. Preheat the oven to 350°F. Grease an 8" round pan, line it with parchment, and grease the parchment.
+2. Whisk the flour, baking powder, baking soda, cinnamon, ginger, nutmeg, allspice, and salt in a large bowl.
+3. Whisk the sugar, brown sugar, olive oil, pumpkin, eggs, and vanilla in a medium bowl.
+4. Stir the wet ingredients into the dry. Pour into the pan.
+5. Bake for 35-40 minutes.
+6. Cool completely in the pan on a wire rack, then turn out.
 
 **Cinnamon Cream Cheese Frosting**
-9. Sift together the powdered sugar and cinnamon.
-10. Use an electric mixer with paddle attachment and beat the butter and cream cheese until completely combined, creamy and fluffy.
-11. Mix in the vanilla and salt.
-12. Turn the mixer off and add the powdered sugar mixture. Beat on low until powdered sugar is no longer visible.
-13. Turn the mixer to medium high and beat for one minute.
-14. Use right away or cover with plastic wrap or in an airtight container.
-    1. Refrigerate for up to 4 days.
+7. Sift the powdered sugar and cinnamon together.
+8. Beat the butter and cream cheese with the paddle until creamy and fluffy.
+9. Mix in the vanilla and salt.
+10. Turn the mixer off and add the powdered sugar mixture. Beat on low until no sugar is visible.
+11. Beat on medium-high for 1 minute.
+12. Use right away, or cover and refrigerate for up to 4 days.
 
 ---
 
 # Cookies
 
-## Chocolate Chip
+## Chocolate Chip Cookies
 
 **Ingredients**
 - 1 cup butter
+- 1 cup (100g) nuts
 - 3 cups (375g) flour
 - 1 Tbsp (12g) baking powder
 - 1 tsp (6g) table salt (or 2 tsp Diamond kosher)
@@ -542,24 +530,24 @@
 - 2 tsp (10g) vanilla extract
 - 2 eggs
 - 1½ cups (255g) chocolate chips
-- 1 cup (100g) nuts
 
 **Directions**
-1. Melt butter.
-2. Bake nuts at 325°F for 5+ minutes.
-3. In a medium bowl, sift and whisk flour, baking powder, and salt.
-4. In a large bowl whisk sugars and butter.
+1. Melt the butter.
+2. Toast the nuts at 325°F for 5+ minutes.
+3. Sift and whisk the flour, baking powder, and salt in a medium bowl.
+4. Whisk the sugars and butter in a large bowl.
 5. Whisk in the vanilla and eggs.
 6. Fold in the chocolate chips and nuts.
 7. Fold in the dry ingredients.
 8. Chill the dough overnight.
 9. Preheat the oven to 350°F.
    1. If frozen, 325°F.
-10. Bake for 17 minutes.
+10. Scoop the chilled dough into 2 Tbsp balls on a baking sheet.
+11. Bake for 17 minutes.
     1. If frozen, 19 minutes.
-11. Cool on the pan.
+12. Cool on the pan.
 
-## Lemon Turmeric Crinkle
+## Lemon Turmeric Crinkle Cookies
 
 **Ingredients**
 - 3 Tbsp olive oil
@@ -577,22 +565,20 @@
 - ¾ cup (~90g) powdered sugar
 
 **Directions**
-1. In a large bowl, whisk together oil and turmeric until combined.
-   1. Let sit for about 30 seconds to let turmeric dissolve.
-2. Add sugar, lemon zest, lemon juice, cream cheese, egg and vanilla.
-   1. Vigorously whisk to combine and aerate the mixture, about 1 minute.
-3. Whisk in baking soda and salt.
-4. Stir in flour to combine.
-5. Cover and refrigerate dough until hard enough to scoop, about 30 minutes and up to 24 hours.
-6. Heat the oven to 350°F and line a couple of baking sheets with parchment.
-7. Using a 1½-Tbsp cookie scoop (or two spoons) and working one at a time, scoop out 1½-inch/29-gram rounds and coat them in powdered sugar.
-8. Place them a couple of inches apart on the baking sheets.
+1. Whisk the oil, turmeric, and ginger in a large bowl. Let sit for about 30 seconds so the spices dissolve.
+2. Add the sugar, lemon zest, lemon juice, cream cheese, egg, and vanilla. Whisk hard to combine and aerate, about 1 minute.
+3. Whisk in the baking soda and salt.
+4. Stir in the flour until combined.
+5. Cover and refrigerate until firm enough to scoop, 30 minutes to 24 hours.
+6. Preheat the oven to 350°F. Line 2 baking sheets with parchment.
+7. Scoop 1½" (29g) balls with a 1½ Tbsp scoop, one at a time, and roll each in the powdered sugar.
+8. Place a couple of inches apart on the sheets.
 9. Bake for 15-17 minutes.
-10. Let cool completely on the pan before eating.
+10. Cool completely on the pan.
 
 Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cookies
 
-## Mint Chocolate Crinkle
+## Mint Chocolate Crinkle Cookies
 
 **Ingredients**
 - 2 cups (250g) flour
@@ -611,21 +597,21 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - Powdered sugar
 
 **Directions**
-1. Whisk the flour, cocoa powder, baking soda, and salt together in a large bowl.
-2. Beat the butter, granulated sugar, and brown sugar together on medium-high until fluffy and creamed, about 2 minutes.
-3. Beat in eggs and vanilla on high speed.
-4. On low speed, slowly mix in the dry ingredients until combined.
-5. Beat in the chocolate chips.
-6. Cover dough and chill for at least 2 hours and up to 3 days.
-7. Allow cookies to sit at room temp for 15 minutes.
+1. Whisk the flour, cocoa powder, baking soda, and salt in a large bowl.
+2. Beat the butter, sugar, and brown sugar on medium-high until light and fluffy, about 2 minutes.
+3. Beat in the eggs and vanilla on high.
+4. On low, slowly mix in the dry ingredients until combined.
+5. Mix in the Andes chips and chocolate chips.
+6. Cover and chill for 2 hours to 3 days.
+7. Let the dough sit at room temp for 15 minutes.
 8. Preheat the oven to 350°F.
-   1. If frozen, bake at 325°F.
-9. Scoop and roll balls of dough in the powdered sugar.
+   1. If frozen, 325°F.
+9. Scoop balls and roll them in powdered sugar.
 10. Bake for 15 minutes.
-    1. If frozen, bake for 18 minutes.
-11. Cool cookies for 5 minutes on the baking sheet, then transfer to a wire rack to cool completely.
+    1. If frozen, 18 minutes.
+11. Cool on the sheet for 5 minutes, then move to a wire rack.
 
-## Pumpkin Chocolate Chip
+## Pumpkin Chocolate Chip Cookies
 
 **Ingredients**
 - 1⅓ cups (~305g) canned pumpkin
@@ -643,38 +629,20 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 1 Tbsp vanilla extract
 
 **Directions**
-1. Gather the ingredients. Preheat the oven to 350°F. Grease a baking sheet.
-2. Combine pumpkin, sugar, oil, and egg in a large bowl. Dissolve baking soda into milk in a small bowl and stir in.
-3. Stir together flour, baking powder, cinnamon, and salt in a separate bowl. Add flour mixture to pumpkin mixture and mix well. Add chocolate chips, walnuts, and vanilla; stir just to combine.
-4. Drop by spoonful on the prepared cookie sheet and bake in the preheated oven until lightly brown and firm, approximately 10 minutes.
-5. Let cool on the baking sheet for 2 minutes before transferring to a wire rack to cool completely.
+1. Preheat the oven to 350°F. Grease a baking sheet.
+2. Mix the pumpkin, sugar, oil, and egg in a large bowl.
+3. Dissolve the baking soda in the milk and stir it in.
+4. Whisk the flour, baking powder, cinnamon, and salt in another bowl.
+5. Add the flour mixture to the pumpkin mixture and mix well.
+6. Stir in the chocolate chips, walnuts, and vanilla until just combined.
+7. Drop spoonfuls onto the sheet. Bake until lightly browned and firm, about 10 minutes.
+8. Cool on the sheet for 2 minutes, then move to a wire rack.
 
 ---
 
 # Ice cream
 
-## Lemon Gingersnap
-
-**Ingredients**
-- 1 cup (~225g) whole milk
-- 2 cups (~455g) heavy cream
-- ¾ cup (~150g) sugar
-- ½ cup collagen powder
-- pinch of salt
-- ¼ cup (~60g) lemon juice
-- 3 Tbsp lemon zest
-- ¾ cup crushed gingersnaps
-
-**Directions**
-1. Whisk milk, cream, sugar, collagen powder, and salt until sugar is dissolved.
-2. Cover and refrigerate 2+ hours.
-3. Whisk in lemon juice.
-4. Turn the ice cream maker on, and pour the mixture in.
-5. Mix for 10-12 minutes.
-6. Add lemon zest and gingersnaps and mix until combined.
-7. Freeze for 3+ hours.
-
-## Chocolate
+## Chocolate Ice Cream
 
 **Ingredients**
 - ¾ cup (~65g) cocoa powder
@@ -689,15 +657,33 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - ⅓ cup (~90g) peanut butter
 
 **Directions**
-1. Sift and whisk cocoa, sugar, and salt.
-2. Add milk and whisk until well blended.
-3. Mix heavy cream and vanilla together.
-4. Stir in the heavy cream.
-   1. Cover and refrigerate 1+ hour(s) or overnight.
-5. Turn the ice cream maker on, and pour the mixture in.
-6. Mix for 14 minutes.
-7. Add additions and mix for 2 minutes.
-8. Freeze for 2+ hours.
+1. Sift and whisk the cocoa, sugar, brown sugar, and salt.
+2. Whisk in the milk until well blended.
+3. Mix the cream and vanilla, then stir it into the cocoa mixture.
+4. Cover and refrigerate for 1+ hour or overnight.
+5. Turn on the ice cream maker and pour in the mixture. Churn for 14 minutes.
+6. Add the additions and churn for 2 minutes.
+7. Freeze for 2+ hours.
+
+## Lemon Gingersnap Ice Cream
+
+**Ingredients**
+- 1 cup (~225g) whole milk
+- 2 cups (~455g) heavy cream
+- ¾ cup (~150g) sugar
+- ½ cup collagen powder
+- Pinch of salt
+- ¼ cup (~60g) lemon juice
+- 3 Tbsp lemon zest
+- ¾ cup crushed gingersnaps
+
+**Directions**
+1. Whisk the milk, cream, sugar, collagen, and salt until the sugar dissolves.
+2. Cover and refrigerate for 2+ hours.
+3. Whisk in the lemon juice.
+4. Turn on the ice cream maker and pour in the mixture. Churn for 10-12 minutes.
+5. Add the lemon zest and gingersnaps. Churn until mixed in.
+6. Freeze for 3+ hours.
 
 ---
 
@@ -706,20 +692,19 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Chili Oil
 
 **Ingredients**
-- 1 cup (~200g) neutral oil (avocado, vegetable, canola, etc)
 - 5 garlic cloves, finely chopped
 - ¼ cup chili flakes
 - 2 Tbsp sesame seeds
 - 1 tsp sugar
 - ½ tsp salt
+- 1 cup (~200g) neutral oil (avocado, vegetable, canola, etc.)
 
 **Directions**
-1. Add all ingredients (except oil) in a large heatproof bowl. Mix well.
-2. Heat the oil in a saucepan over medium low heat until small bubbles start to appear.
-   1. Make sure the oil isn't too hot, or it will burn the ingredients.
-3. Turn off the heat and carefully pour the oil over the other ingredients.
-4. Mix well.
-5. Once cooled, keep in the fridge.
+1. Mix everything except the oil in a large heatproof bowl.
+2. Heat the oil in a saucepan over medium-low heat until small bubbles appear.
+   1. Don't let it get too hot, or it will burn the garlic and chili.
+3. Turn off the heat. Carefully pour the oil over the bowl and mix well.
+4. Let cool, then store in the fridge.
 
 ---
 
@@ -737,9 +722,9 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 1 Tbsp ginger & turmeric mix
 
 **Directions**
-1. Put ingredients into the blender in the order listed.
-2. Start blending on low speed and increase to high.
-3. Blend on high speed for 50-60 seconds until mixture is smooth.
+1. Add everything to the blender in the order listed.
+2. Start blending on low, then increase to high.
+3. Blend on high for 50-60 seconds, until smooth.
 
 ---
 
@@ -749,47 +734,27 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 
 **Ingredients**
 - 2 cups (~225g) shredded cheese
-- ¾ cup (~90g) flour
 - ¼ cup butter
+- ¾ cup (~90g) flour
 - ½ tsp salt
 - ¼ tsp garlic powder
 - 1+ Tbsp milk or water
 
 **Directions**
-1. In a food processor, place the cheese, butter, flour, salt and garlic powder and pulse until chunky.
-2. Add in 1 tablespoon of liquid and turn on the food processor until a dough ball forms. If ball isn't forming, add another tablespoon of liquid.
-3. Dust a work surface with a little flour. Roll the dough into a ball and then divide it into 4 balls. With your hands roll each ball into a 1-inch rope. Wrap the 4 ropes in saran wrap and place in the freezer for 45-60 minutes or until just hard to the touch.
-4. Preheat oven to 350°F. Spray a baking sheet with cooking spray.
-5. Take out the dough ropes and slice into ¼ inch slices. Place on baking sheet and press a dot in the middle of each cracker with a wooden skewer or a fork.
-6. Bake for 11-13 minutes or just golden brown. Let cool completely on the baking sheet, they will continue to crisp up as they cool.
+1. Pulse the cheese, butter, flour, salt, and garlic powder in a food processor until chunky.
+2. Add 1 Tbsp of the liquid and run until a dough ball forms.
+   1. If it won't form a ball, add another 1 Tbsp.
+3. On a lightly floured surface, divide the dough into 4 balls. Roll each into a 1" rope.
+4. Wrap the ropes in plastic wrap and freeze for 45-60 minutes, until just hard to the touch.
+5. Preheat the oven to 350°F. Spray a baking sheet with cooking spray.
+6. Slice the ropes into ¼" rounds and place on the sheet.
+7. Press a dot into the center of each cracker with a skewer or fork.
+8. Bake for 11-13 minutes, until just golden brown.
+9. Cool completely on the sheet. They crisp up as they cool.
 
 ---
 
 # Sweets & treats
-
-## Brownies
-
-**Ingredients**
-- 1 cup (~200g) sugar
-- ¾ cup (~90g) flour
-- ⅔ cup (~55g) cocoa powder
-- ½ cup (~60g) powdered sugar
-- ½ cup (~85g) chocolate chips
-- ¾ tsp salt
-- 2 eggs
-- ½ cup (~110g) olive oil
-- 2 Tbsp water
-- ½ tsp vanilla
-
-**Directions**
-1. Preheat the oven to 325°F.
-2. Grease an 8x8 baking dish with butter and line it with parchment paper. Grease parchment paper.
-3. In a medium bowl, combine the sugar, flour, cocoa powder, powdered sugar, chocolate chips, and salt.
-4. In a large bowl, whisk the eggs, olive oil, water, and vanilla.
-5. Add the dry mix to the wet mix and stir until just combined.
-6. Pour the batter into the prepared pan and smooth the top.
-7. Bake for 40-45 minutes.
-8. Cool completely before slicing.
 
 ## Chia Jam
 
@@ -800,12 +765,48 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 2 Tbsp honey
 
 **Directions**
-1. Heat fruit in a small saucepan over medium-high heat, stirring occasionally, until the fruit is heated through and begins to break down and bubble.
-   1. Use a spoon or potato masher to mash the fruit to your desired consistency.
-2. Stir in the chia seeds and lemon juice until combined. Then taste, and stir in 1 or 2 tablespoons sweetener if needed.
-3. Remove from heat and let cool for 5 minutes.
-4. Give the jam one final good stir.
-   1. Serve immediately, or transfer to a sealed container and refrigerate for up to 1 week, or freeze for up to 3 months.
+1. Heat the fruit in a small saucepan over medium-high heat, stirring now and then, until it breaks down and bubbles.
+2. Mash with a spoon or potato masher to the texture you like.
+3. Stir in the chia seeds and lemon juice.
+4. Taste, and stir in 1-2 Tbsp honey if needed.
+5. Remove from the heat and cool for 5 minutes.
+6. Give it one last good stir.
+7. Serve, or refrigerate in a sealed container for up to 1 week. Freeze for up to 3 months.
+
+## Maple Pecan Bars | GF
+
+**Crust**
+- 1½ cups (~180g) gluten-free flour
+- ⅓ cup (~65g) sugar
+- ¼ tsp salt
+- 8 Tbsp butter, room temp
+
+**Pecan Filling**
+- 2 eggs
+- ⅔ cup (~210g) maple syrup
+- ⅔ cup (~140g) brown sugar
+- 2 tsp vanilla extract
+- 1⅓ Tbsp butter, room temp
+- 1⅓ cups (~155g) pecans, broken, plus a few for the top
+
+**Directions**
+1. Preheat the oven to 375°F. Line an 8x8" pan with parchment, leaving an overhang so you can lift the bars out.
+2. Mix the flour, sugar, and salt with a mixer on low for about 5 seconds.
+3. Add the butter 1 piece at a time. Mix until a dough forms and pulls away from the bowl, 2-3 minutes.
+4. Press the dough into an even layer in the pan.
+5. Bake for 14-16 minutes, until set. The edges may start to brown.
+6. Lower the oven to 325°F.
+
+**Pecan Filling**
+7. Beat the eggs well with a mixer in a large bowl.
+8. Add the maple syrup and brown sugar. Beat until combined and a little frothy.
+9. Add the vanilla, butter, and pecans and mix well.
+10. Pour over the baked crust. Scatter a few extra pecans on top.
+11. Bake at 325°F for 45 minutes.
+    1. Check at 30-35 minutes. If the pecans are browning too much, cover with foil for the last 10 minutes.
+    2. If your oven runs hot, check at 30 minutes and cover with foil for the rest of the bake.
+12. Cool, then lift out and cut into squares.
+13. Keeps in the fridge for up to 1 week.
 
 ## Nut Butter Balls
 
@@ -821,47 +822,35 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - ½ tsp salt
 
 **Directions**
-1. Stir ingredients together.
-2. Let chill in the fridge for 30 minutes.
+1. Stir everything together.
+2. Chill for 30 minutes.
 3. Roll into balls.
 4. Store in the fridge or freezer.
 
-## Pecan Bars | GF
+## Olive Oil Brownies
 
-**Crust**
-- 1½ cups (~180g) gluten-free flour
-- ⅓ cup (~65g) sugar
-- ¼ tsp salt
-- 8 Tbsp butter, room temp
-
-**Pecan Filling**
+**Ingredients**
+- 1 cup (~200g) sugar
+- ¾ cup (~90g) flour
+- ⅔ cup (~55g) cocoa powder
+- ½ cup (~60g) powdered sugar
+- ½ cup (~85g) chocolate chips
+- ¾ tsp salt
 - 2 eggs
-- ⅔ cup (~210g) maple syrup
-- ⅔ cup (~140g) brown sugar
-- 2 tsp vanilla extract
-- 1⅓ Tbsp butter, room temp
-- 1⅓ cups (~155g) pecans, broken
+- ½ cup (~110g) olive oil
+- 2 Tbsp water
+- ½ tsp vanilla
 
 **Directions**
-1. Preheat oven to 375°F.
-2. Line an 8 inch square baking pan with parchment paper such that the paper hangs over the edges OR is tucked in in such a way that you can lift the paper right out of the pan when the bars are done.
-3. Using a stand mixer or hand mixer, add flour, sugar, and salt to a large mixing bowl and on low speed combine for about 5 seconds.
-4. Add butter, 1 piece at a time and continue mixing until a dough forms and pulls away from the sides of the bowl, about 2-3 minutes.
-5. Using your hands, press the remaining dough into an even layer in the prepared baking pan.
-6. Bake 14-16 minutes or until set, edges may start to brown.
-7. After cookie base is baked, reduce oven to 325°F.
+1. Preheat the oven to 325°F. Grease an 8x8" pan with butter, line it with parchment, and grease the parchment.
+2. Mix the sugar, flour, cocoa powder, powdered sugar, chocolate chips, and salt in a medium bowl.
+3. Whisk the eggs, olive oil, water, and vanilla in a large bowl.
+4. Add the dry mixture to the wet and stir until just combined.
+5. Pour into the pan and smooth the top.
+6. Bake for 40-45 minutes.
+7. Cool completely before slicing.
 
-**Make Filling**
-8. In a large bowl, beat eggs well using an electric mixer.
-9. Add maple syrup and brown sugar, beat until well combined and a little frothy.
-10. Add the last three ingredients (vanilla, butter, pecans) and mix until well combined.
-11. Pour on top of cooked cookie base.
-12. Add a few extra whole or crushed pecans to the top of the pie in any design or random pattern you like.
-13. Bake (at 325°F) for 45 minutes, checking at 30-35 minutes to make sure pecans not burning. If pecans are starting to brown too much, cover with foil for the last 10 minutes. Update: if your oven runs "hot" check at 30 minutes to make sure pecans not burning and cover with foil to continue baking.
-14. Let cool. Remove from pan and slice into squares.
-15. Stays well in the refrigerator for up to a week.
-
-## Perfect Bars | GF
+## Peanut Butter Protein Bars | GF
 
 **Ingredients**
 - 1¼ cups (~110g) oat flour
@@ -874,16 +863,38 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - ¾ cup (~130g) mini chocolate chips
 
 **Directions**
-1. In a large bowl, mix together oat flour, protein powder, and salt.
-2. Add in peanut butter, honey, vanilla extract, and 1 Tbsp coconut oil. Mix. It will be very thick; use your hands to really mix well. It should eventually come together like playdough, but if it's still too dry add more coconut oil. You want them to be FIRM not soft, and too much coconut oil will make them soft.
-3. Mix in chocolate chips, again using hand or spoon.
-4. Press into a bread pan (~8×4) and add more chocolate chips on top if desired. Press them into the top.
-5. Let sit in the fridge for at least 1 hour before cutting into.
+1. Mix the oat flour, protein powder, and salt in a large bowl.
+2. Add the peanut butter, honey, vanilla, and 1 Tbsp of the coconut oil. Mix well with your hands; it will be very thick.
+   1. It should come together like playdough. If it's too dry, add more coconut oil, but go easy: you want firm bars, and too much makes them soft.
+3. Mix in the chocolate chips.
+4. Press into a loaf pan (about 8x4"). Press extra chips into the top if you like.
+5. Chill for at least 1 hour before cutting.
 6. Store in the fridge.
 
 ---
 
 # Savory
+
+## Baked Feta Pasta
+
+**Ingredients**
+- 1 pint cherry tomatoes
+- 3 cloves garlic, smashed
+- ½ cup (~110g) extra virgin olive oil
+- Salt and pepper, to taste
+- Crushed red pepper flakes
+- 1 (8 oz) block feta
+- 1 Tbsp pesto
+- 10 oz pasta
+- Handful of spinach
+
+**Directions**
+1. Preheat the oven to 400°F.
+2. Toss the tomatoes, garlic, and most of the olive oil in a large ovenproof skillet or medium baking dish. Season with salt and red pepper flakes.
+3. Set the feta in the center. Drizzle with the pesto and the rest of the olive oil.
+4. Bake for 40-45 minutes, until the tomatoes burst and the feta is golden.
+5. Meanwhile, cook the pasta in salted boiling water according to the package.
+6. Add the pasta and raw spinach to the dish. Stir until the sauce is creamy and coats the pasta.
 
 ## Beef Stew
 
@@ -891,10 +902,9 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 1 Tbsp (or more) vegetable oil
 - 2 lb beef chuck stew meat, cut into 1" cubes
 - 1 medium yellow onion, chopped
-- 2 carrots, peeled, cut into rounds
+- 2 carrots, peeled and cut into rounds
 - 2 stalks celery, chopped
-- Kosher salt
-- Freshly ground black pepper
+- Kosher salt and black pepper
 - 3 cloves garlic, finely chopped
 - ¼ cup tomato paste
 - 6 cups low-sodium beef broth
@@ -907,13 +917,19 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - ¼ cup chopped fresh parsley
 
 **Directions**
-1. In a large Dutch oven or heavy pot over medium heat, heat oil. Add beef and cook, turning occasionally, until seared on all sides, about 10 minutes. Transfer beef to a plate.
-2. Coat bottom of the pot with oil if needed and heat over medium-high heat. Cook onion, carrots, and celery, stirring occasionally, until softened, about 7 minutes; season with salt and pepper. Add garlic and tomato paste and cook, stirring, until garlic is fragrant and tomato paste is darkened, about 2 minutes. Return beef and any accumulated juices to the pot. Add broth, wine, Worcestershire, thyme, and bay leaves. Bring to a boil, then reduce heat to medium-low and bring to a simmer; season with salt and pepper. Cover and simmer, stirring occasionally, until beef is tender, 30 to 45 minutes.
-3. Add potatoes and simmer, covered, until potatoes are tender, about 15 minutes.
-4. Remove bay leaves and thyme. Stir in peas and cook, stirring, until warmed through, about 2 minutes; season with salt and pepper.
-5. Divide stew among bowls. Top with parsley.
+1. Heat the oil in a large Dutch oven or heavy pot over medium heat.
+2. Sear the beef on all sides, turning now and then, about 10 minutes. Move it to a plate.
+3. Add more oil if the pot looks dry and turn the heat to medium-high.
+4. Cook the onion, carrots, and celery, stirring now and then, until softened, about 7 minutes. Season with salt and pepper.
+5. Add the garlic and tomato paste. Cook, stirring, until fragrant and the paste darkens, about 2 minutes.
+6. Return the beef and its juices to the pot. Add the broth, wine, Worcestershire, thyme, and bay leaves.
+7. Bring to a boil, then lower to medium-low and simmer. Season with salt and pepper.
+8. Cover and simmer, stirring now and then, until the beef is tender, 30-45 minutes.
+9. Add the potatoes and simmer, covered, until tender, about 15 minutes.
+10. Remove the bay leaves and thyme. Stir in the peas and cook until warmed through, about 2 minutes.
+11. Season with salt and pepper. Serve topped with parsley.
 
-## Carrot and Red Lentil Soup
+## Carrot & Red Lentil Soup
 
 **Ingredients**
 - 3 Tbsp olive oil or butter
@@ -930,10 +946,13 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - Salt and pepper
 
 **Directions**
-1. Chop all the vegetables for the soup.
-2. Set a large 6-8 quart soup pot over medium heat. Add the oil to the pot. Once hot, add the chopped onions, carrots, celery, and garlic. And sauté for 3-5 minutes until the onions are soft.
-3. Add the vegetable broth, canned tomatoes, dried lentils, tomato paste, and Italian seasoning. Stir well to make sure the lentils don't stick together.
-4. Bring to a boil, then lower the heat if needed and simmer the soup for 20 to 25 minutes, stirring occasionally. You can partially cover the pot while cooking for less splatter.
+1. Chop the vegetables.
+2. Heat the oil in a large (6-8 quart) pot over medium heat.
+3. Add the onion, carrots, celery, and garlic. Sauté until the onion is soft, 3-5 minutes.
+4. Add the broth, tomatoes, beans, lentils, tomato paste, and Italian seasoning. Stir well so the lentils don't clump.
+5. Bring to a boil, then lower the heat and simmer for 20-25 minutes, stirring now and then.
+   1. Partially cover the pot to cut down on splatter.
+6. Season with salt and pepper.
 
 ## Coconut Tandoori Chicken
 
@@ -952,57 +971,38 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 
 **Directions**
 1. Add everything to the Instant Pot.
-2. Cook for 5 minutes manual high pressure.
-   1. Slow cooker: 4 hours high or 6 hours low. If frozen, 6 hours high.
-   2. If frozen, 15 minutes manual high pressure.
-3. Cook for an additional 10 minutes natural release.
-4. Shred.
-
-## Baked Feta & Cherry Tomato Pasta
-
-**Ingredients**
-- 1 pint cherry tomatoes
-- 3 cloves garlic, smashed
-- ½ cup (~110g) extra virgin olive oil
-- Salt & pepper for taste
-- Crushed red pepper flakes
-- 1 (8 oz) block feta
-- 1 Tbsp pesto
-- 10 oz pasta
-- Handful of spinach
-
-**Directions**
-1. Preheat the oven to 400°F.
-2. In a large ovenproof skillet or medium baking dish, combine tomatoes, garlic, and most of the olive oil. Season with salt and red pepper flakes and toss to combine.
-3. Place feta into the center of the tomato mixture and drizzle top with pesto and remaining olive oil.
-4. Bake for 40 to 45 minutes, until tomatoes are bursting and the feta is golden on top.
-5. Meanwhile, in a large pot of salted boiling water, cook pasta according to package instructions.
-6. Once the tomato and feta mixture is ready, add cooked pasta and uncooked spinach. Mix until sauce is creamy and coating the pasta.
+2. Cook on manual high pressure for 5 minutes.
+   1. If frozen, 15 minutes.
+   2. If using a slow cooker, cook for 4 hours on high or 6 hours on low. If frozen, 6 hours on high.
+3. Let the pressure release naturally for 10 minutes.
+4. Shred the chicken.
 
 ## White Bean & Bacon Pasta
 
 **Ingredients**
-- Bacon
-- Pasta
-- ½ white onion (diced)
-- Garlic
+- ⅔ package bacon
+- Pasta (fettuccine or other wide pasta)
+- ½ white onion, diced
+- Olive oil
+- 2-3 spoonfuls garlic
 - 1 can coconut milk
 - ⅓ cup pesto
-- 1 can cannellini (white) beans
-- Spinach
-- Goat cheese (or parmesan)
-- Parsley
+- 1 can cannellini (white) beans, drained
+- 3 handfuls spinach
+- ⅓ cup goat cheese (or parmesan)
+- Handful of chopped parsley
+- 2-3 spoonfuls chili onion oil
+- Truffle oil, for drizzling
 
 **Directions**
-1. Bake bacon.
-2. Boil pasta (fettuccine/wide pasta).
-3. In a separate pan, sauté onions on medium with olive oil.
-4. Once starting to brown, add 2-3 spoonfuls of garlic.
-5. Once browned, add coconut milk, ⅓ cup pesto. Mix together and simmer for 5 minutes.
-6. Add and stir drained beans, 3 handfuls of spinach.
-7. Add ⅓ cup goat cheese.
-8. Lower heat and simmer for a few minutes.
-9. Cut up ⅔ package of cut bacon and add to the pan.
-10. Drain pasta and add ingredients from pan into drained pasta.
-11. Add a handful of chopped parsley, 2-3 spoonfuls of chili onion oil.
-12. Serve with drizzled truffle oil.
+1. Bake the bacon.
+2. Boil the pasta.
+3. Sauté the onion in olive oil over medium heat in a separate pan.
+4. When it starts to brown, add the garlic.
+5. When the onion and garlic are browned, add the coconut milk and pesto. Stir and simmer for 5 minutes.
+6. Stir in the beans, spinach, and goat cheese.
+7. Lower the heat and simmer for a few minutes.
+8. Chop the bacon and stir it in.
+9. Drain the pasta and toss it with the sauce.
+10. Stir in the parsley and chili onion oil.
+11. Serve drizzled with truffle oil.
