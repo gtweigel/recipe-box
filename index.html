@@ -74,8 +74,9 @@ section.cat{padding-top:22px}
 @media(max-width:359px){#wake span{display:none}#wake{padding:0 10px}}
 .cols{display:grid;gap:8px 48px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:780px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
-.cols h2{padding:22px 0 4px}
-.cols h3{font-size:17px;margin:18px 0 2px;font-weight:700}
+.cols h2,section.cat h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);padding:30px 0 8px;border-bottom:2px solid var(--acc)}
+section.cat h2{padding-top:8px}
+.cols h3{font-size:20px;margin:26px 0 2px;font-weight:700}
 .ing,.steps{list-style:none;margin:0;padding:0}
 .ing li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
 .tick{flex:none;align-self:flex-start;position:relative;display:grid;place-items:center;padding:0;border:2px solid var(--line);border-radius:50%;background:none;color:var(--acc);font-weight:700;line-height:1}
@@ -234,8 +235,17 @@ function toVol(g, name){
 }
 const AMT = /^((?:\d+(?:\.\d+)?\s*)?[¼½¾⅓⅔⅛]?)(\+?)\s+(cups?|Tbsp|tsp|oz|lb)\b\.?\s*(?:\((~?)(\d+)\s*g\+?\))?\s*(.*)$/;
 
+const SP = { cup: 1, cups: 1, Tbsp: 1/16, tsp: 1/48 };
+const qty = q => q.split(/\s+/).reduce((a, p) => a + (FR[p] ?? (p.length > 1 && FR[p.slice(-1)] != null ? parseFloat(p) + FR[p.slice(-1)] : parseFloat(p) || 0)), 0);
 function ingredient(text, grams){
-  let m = text.match(AMT);
+  // compound amounts: "½ cup + 2 Tbsp sugar"
+  let m = text.match(/^((?:\d+\s*)?[¼½¾⅓⅔⅛]?)\s+(cups?|Tbsp|tsp)\s*\+\s*((?:\d+\s*)?[¼½¾⅓⅔⅛]?)\s+(cups?|Tbsp|tsp)\b\.?\s+(.*)$/);
+  if (m && m[1].trim() && m[3].trim()){
+    const name = m[5], hit = CUP.find(([re]) => re.test(name.split(/[,(]/)[0]));
+    if (grams && hit && hit[1] && !isButter(name)) return { amt: '<span class="est">~</span>' + roundG((qty(m[1].trim()) * SP[m[2]] + qty(m[3].trim()) * SP[m[4]]) * hit[1]) + 'g', nm: esc(name) };
+    return { amt: esc(m[1].trim() + ' ' + m[2]) + '<br>+ ' + esc(m[3].trim() + ' ' + m[4]), nm: esc(name) };
+  }
+  m = text.match(AMT);
   if (m && m[1].trim()){
     const q = m[1].trim(), plus = m[2], unit = m[3], est = m[4], g = m[5];
     let name = m[6];
