@@ -1,5 +1,5 @@
 // Recipe box service worker: works offline, pulls fresh copies when online.
-const CACHE = 'recipe-box-v1';
+const CACHE = 'recipe-box-v2';
 const FILES = [
   './', 'index.html', 'recipes.md', 'manifest.webmanifest',
   'fonts/ah-400.woff2', 'fonts/ah-700.woff2', 'fonts/ah-400i.woff2',
