@@ -8,7 +8,7 @@
 
 **Cakes & pies:** Bourbon Brûlée Pumpkin Pie · Chocolate Orange Olive Oil Cake · Cinnamon Sugar Apple Cake · Flourless Chocolate Cake · Pumpkin Olive Oil Cake
 
-**Cookies:** Chocolate Chip Cookies · Lemon Turmeric Crinkle Cookies · Mint Chocolate Crinkle Cookies · Pumpkin Chocolate Chip Cookies
+**Cookies:** Chocolate Chip Cookies · Ginger White Chocolate Cookies · Lemon Turmeric Crinkle Cookies · Mint Chocolate Crinkle Cookies · Pumpkin Chocolate Chip Cookies
 
 **Ice cream:** Chocolate Ice Cream · Lemon Gingersnap Ice Cream
 
@@ -546,6 +546,36 @@
 11. Bake for 17 minutes.
     1. If frozen, 19 minutes.
 12. Cool on the pan.
+
+## Ginger White Chocolate Cookies
+
+**Ingredients**
+- 10 Tbsp unsalted butter (1 stick + 2 Tbsp)
+- 2 tsp ground ginger
+- ½ tsp ground cinnamon
+- ½ cup (~107g) dark brown sugar, packed
+- ⅓ cup (~67g) sugar
+- 1 large egg
+- 1 Tbsp molasses
+- ½ tsp baking soda
+- ½ tsp table salt (or 1 tsp Diamond kosher)
+- 1¾ cups (~220g) all-purpose flour
+- 1 cup (~170g) white chocolate chips
+
+**Directions**
+1. Melt the butter in a large microwave-safe bowl. Whisk in the ginger and cinnamon, then cool for 5 minutes.
+   1. Warm butter blooms the spices for a deeper ginger flavor.
+   2. For more bite, use 1 Tbsp ginger.
+2. Whisk in the sugars, then the egg and molasses, until smooth.
+3. Whisk in the baking soda and salt until no lumps remain.
+4. Stir in the flour until just combined, then fold in the white chocolate chips.
+5. Scoop into 12 balls (2 Tbsp each), cover, and chill for at least 30 minutes, or overnight.
+   1. To freeze, freeze the balls on a sheet, then bag them for up to 3 months.
+6. Preheat the oven to 350°F. Line two baking sheets with parchment.
+   1. If frozen, 325°F.
+7. Space the balls on the sheets. Bake for 11-13 minutes, until the edges are set and the centers look a little underdone.
+   1. If frozen, 14-16 minutes.
+8. Cool on the pan for 10 minutes, then move to a rack.
 
 ## Lemon Turmeric Crinkle Cookies
 
