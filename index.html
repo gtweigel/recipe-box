@@ -50,6 +50,7 @@ h2{font-size:15px;font-weight:700;color:var(--mute);margin:0}
 #q::placeholder{color:var(--mute)}
 .cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 100%;padding:2px 0}
 .cats::-webkit-scrollbar{display:none}
+@media(min-width:780px){.cats{flex-wrap:wrap;overflow:visible}}
 .cats a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:99px;background:var(--soft);min-height:40px;display:flex;align-items:center}
 section.cat{padding-top:22px}
 .list{list-style:none;margin:6px 0 0;padding:0}
