@@ -87,7 +87,6 @@ section.cat{padding-top:22px}
 #reset.off{visibility:hidden}
 .ing .amt{flex:0 0 5.6em;font-weight:700}
 .ing .amt .est{font-weight:400;color:var(--mute)}
-.ing .amt:empty{display:none}
 .ing .nm{flex:1}
 .note{font-size:14px;color:var(--mute);margin:10px 0 0}
 .steps li{display:flex;gap:12px;padding:10px 12px;margin:0 -12px;border-radius:10px}
@@ -238,7 +237,10 @@ const AMT = /^((?:\d+(?:\.\d+)?\s*)?[¼½¾⅓⅔⅛]?)(\+?)\s+(cups?|Tbsp|tsp|o
 function ingredient(text, grams){
   let m = text.match(AMT);
   if (m && m[1].trim()){
-    const q = m[1].trim(), plus = m[2], unit = m[3], est = m[4], g = m[5], name = m[6];
+    const q = m[1].trim(), plus = m[2], unit = m[3], est = m[4], g = m[5];
+    let name = m[6];
+    // "1 Tbsp (or more) oil" reads as "oil (or more)"
+    const pq = name.match(/^(\([^)]*\))\s*(.+)/); if (pq) name = pq[2] + ' ' + pq[1];
     const vol = q + plus + ' ' + unit;
     let out = null;
     if (grams && !isButter(name) && unit !== 'tsp' && unit !== 'Tbsp' && !/^\+|^&? ?\d/.test(name)){
@@ -258,6 +260,7 @@ function ingredient(text, grams){
     return { amt: v ? '<span class="est">~</span>' + esc(v) : esc(m[1] + 'g'), nm: esc(m[2]) };
   }
   if ((m = text.match(/^((?:\d+\s*)?[¼½¾⅓⅔⅛]|\d+)(\+?)\s+(.+)/))) return { amt: esc(m[1] + m[2]), nm: esc(m[3]) };
+  if ((m = text.match(/^(pinch|handful|dash|splash) of\s+(.+)/i))) return { amt: esc(m[1].toLowerCase()), nm: esc(m[2]) };
   return { amt: '', nm: esc(text) };
 }
 
