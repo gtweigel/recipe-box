@@ -29,7 +29,7 @@
 ## Banana Bread
 
 **Ingredients**
-- 2 cups (~190g) almond flour
+- 2 cups (190g) almond flour
 - 2 Tbsp sugar
 - 1 tsp baking powder
 - 1½ tsp cinnamon
@@ -38,7 +38,7 @@
 - 2 bananas, mashed
 - 2 eggs
 - 1 tsp vanilla extract
-- ½ cup (~85g) chocolate chips
+- ½ cup (85g) chocolate chips
 
 **Directions**
 1. Preheat the oven to 350°F. Grease a loaf pan or 10" square pan.
@@ -70,7 +70,7 @@
    1. Pour olive oil over the dough and cover.
    2. Let rise until doubled in size, 2+ hours.
 3. Fold and pan
-   1. Generously butter a 13x9" pan. Pour ~1 Tbsp olive oil into the center.
+   1. Generously butter a 13x9" pan. Pour about 1 Tbsp olive oil into the center.
    2. With a fork in each hand, lift the edges of the dough up and over into the center of the bowl. Repeat 3-4 times.
    3. Transfer the dough to the pan.
 4. Second rise
@@ -78,7 +78,7 @@
 5. Bake
    1. Preheat the oven to 450°F.
    2. Gently stretch the dough to fill the pan, then dimple it.
-   3. Drizzle with ~1 Tbsp olive oil and sprinkle with spices.
+   3. Drizzle with about 1 Tbsp olive oil and sprinkle with spices.
    4. Bake for 20 minutes.
 
 ## Pizza Dough
@@ -94,7 +94,7 @@
 - 6 oz tomato paste
 - 1 tsp olive oil
 - 2 tsp spices
-- ¼ cup (~60g) water
+- ¼ cup (60g) water
 
 **Directions**
 1. Make dough
@@ -168,9 +168,9 @@
 - 3 garlic cloves
 - 3 cups spinach
 - Mixed herbs, salt, and pepper
-- ½ cup (~120g) water
+- ½ cup (120g) water
 - 1 cup feta
-- ½ cup (~55g) mozzarella
+- ½ cup (55g) mozzarella
 - 1 egg, separated
 - 1 sheet puff pastry
 - 1 tsp milk
@@ -195,11 +195,11 @@
 
 **Ingredients**
 - 3 eggs
-- ½ cup (~115g) milk
+- ½ cup (115g) milk
 - 1 Tbsp maple syrup
 - 2 Tbsp oil
 - 2 tsp vanilla extract
-- 2 cups (~190g) almond flour
+- 2 cups (190g) almond flour
 - 2 tsp baking powder
 - 1 tsp cinnamon
 - ½ tsp salt
@@ -213,14 +213,14 @@
 ## Blueberry Muffins | GF
 
 **Ingredients**
-- 3 cups (~290g) almond flour
+- 3 cups (290g) almond flour
 - ¾ tsp baking soda
 - ½ tsp salt
 - 3 eggs
-- ½ cup (~170g) honey
+- ½ cup (170g) honey
 - ¼ cup butter, melted (or coconut oil)
-- ¼ cup (~55g) milk
-- 1 cup (~150g) blueberries
+- ¼ cup (55g) milk
+- 1 cup (150g) blueberries
 - 2 Tbsp brown sugar, for topping
 
 **Directions**
@@ -236,14 +236,14 @@
 ## Chocolate Chip Pancakes
 
 **Ingredients**
-- 2 cups (~240g) flour
+- 2 cups (240g) flour
 - 2 tsp baking powder
 - 1 tsp baking soda
 - 2 Tbsp sugar
 - 1 tsp salt
-- 1 cup (~170g) chocolate chips
-- 1 cup (~225g) milk
-- 1 cup (~235g) water
+- 1 cup (170g) chocolate chips
+- 1 cup (225g) milk
+- 1 cup (235g) water
 - 1 tsp vanilla extract
 - 2 eggs
 - 2 Tbsp butter, melted
@@ -270,7 +270,7 @@
 - 3 Tbsp (45g) butter, extra soft
 - ⅓ cup (70g) brown sugar
 - 1 Tbsp cinnamon
-- 1+ cup (~115g+) chopped nuts
+- 1+ cup (115g+) chopped nuts
 
 **Cream Cheese Icing**
 - 2 oz (60g) cream cheese, room temp
@@ -309,13 +309,13 @@
 ## Sourdough Waffles
 
 **Ingredients**
-- 2 cups (~240g) flour
+- 2 cups (240g) flour
 - 2 tsp baking powder
 - 1 tsp baking soda
 - 2 Tbsp sugar
 - 1 tsp salt
 - ½ cup sourdough starter (or ½ cup milk)
-- 1½ cups (~340g) milk
+- 1½ cups (340g) milk
 - 2 eggs
 - 4 Tbsp butter, melted
 
@@ -333,7 +333,7 @@
 
 **Crust**
 - 1½ cups crushed gingersnaps
-- 1½ cups (~150g) graham cracker crumbs
+- 1½ cups (150g) graham cracker crumbs
 - ½ cup butter, melted
 
 **Filling**
@@ -344,10 +344,10 @@
 - ½ tsp salt
 - ¼ tsp cloves
 - 3 eggs
-- 1 cup (~225g) half-and-half
+- 1 cup (225g) half-and-half
 
 **Bourbon-Maple Whipped Cream**
-- 1 cup (~225g) heavy cream
+- 1 cup (225g) heavy cream
 - 2 Tbsp powdered sugar
 - 1 Tbsp bourbon
 - 1 Tbsp maple syrup
@@ -382,13 +382,13 @@
 - ⅔ cup (60g) cocoa powder
 - 1½ tsp (10g) baking soda
 - ½ tsp (3g) salt
-- ½+ cup (~85g+) chocolate chips
+- ½+ cup (85g+) chocolate chips
 - ½ cup (100g) sugar
-- 1 cup (~235g) water
+- 1 cup (235g) water
 - 1½ tsp apple cider vinegar
 
 **Glaze**
-- 2 cups (~240g) powdered sugar
+- 2 cups (240g) powdered sugar
 - 2-4 Tbsp liquid (orange juice, milk, etc.)
 
 **Directions**
@@ -414,18 +414,18 @@
 ## Cinnamon Sugar Apple Cake
 
 **Cake**
-- 1½ cups (~320g) brown sugar
-- ⅓ cup (~65g) oil
+- 1½ cups (320g) brown sugar
+- ⅓ cup (65g) oil
 - 1 egg
-- 1 cup (~225g) milk & 1 Tbsp white vinegar
+- 1 cup (225g) milk & 1 Tbsp white vinegar
 - 1 tsp vanilla
 - 1 tsp baking soda
 - ½ tsp salt
-- 2½ cups (~300g) flour
-- 2½ cups (~280g) chopped apples
+- 2½ cups (300g) flour
+- 2½ cups (280g) chopped apples
 
 **Cinnamon Sugar Topping**
-- ½ cup (~100g) sugar
+- ½ cup (100g) sugar
 - 1 tsp cinnamon
 - 1 Tbsp butter, melted
 
@@ -476,7 +476,7 @@
 ## Pumpkin Olive Oil Cake
 
 **Cake**
-- 1 cup (~120g) flour
+- 1 cup (120g) flour
 - 1 tsp baking powder
 - ½ tsp baking soda
 - 1 tsp cinnamon
@@ -484,15 +484,15 @@
 - ¼ tsp nutmeg
 - ¼ tsp allspice
 - ½ tsp salt
-- ½ cup (~100g) sugar
-- ¼ cup (~55g) brown sugar
-- ½ cup (~110g) olive oil
-- 1 cup (~225g) pumpkin puree
+- ½ cup (100g) sugar
+- ¼ cup (55g) brown sugar
+- ½ cup (110g) olive oil
+- 1 cup (225g) pumpkin puree
 - 2 eggs
 - 1 tsp vanilla extract
 
 **Cinnamon Cream Cheese Frosting**
-- 2 cups (~240g) powdered sugar
+- 2 cups (240g) powdered sugar
 - ¾ tsp cinnamon
 - ¼ cup butter
 - 4 oz cream cheese
@@ -555,14 +555,14 @@
 - 10 Tbsp unsalted butter (1 stick + 2 Tbsp)
 - 2 tsp ground ginger
 - ½ tsp ground cinnamon
-- ½ cup (~107g) dark brown sugar, packed
-- ⅓ cup (~67g) sugar
+- ½ cup (107g) dark brown sugar, packed
+- ⅓ cup (67g) sugar
 - 1 large egg
 - 1 Tbsp molasses
 - ½ tsp baking soda
 - ½ tsp table salt (or 1 tsp Diamond kosher)
-- 1¾ cups (~220g) all-purpose flour
-- 1 cup (~170g) white chocolate chips
+- 1¾ cups (220g) all-purpose flour
+- 1 cup (170g) white chocolate chips
 
 **Directions**
 1. Melt the butter in a large microwave-safe bowl. Whisk in the ginger and cinnamon, then cool for 5 minutes.
@@ -585,7 +585,7 @@
 - 3 Tbsp olive oil
 - ½ tsp ground turmeric
 - ½ tsp ground ginger
-- ¾ cup (~150g) sugar
+- ¾ cup (150g) sugar
 - 2 Tbsp lemon zest (2 lemons)
 - 2 Tbsp lemon juice
 - 4 oz cream cheese
@@ -593,8 +593,8 @@
 - 1 tsp vanilla
 - ¾ tsp baking soda
 - ½ tsp salt
-- 1½ cups (~180g) flour
-- ¾ cup (~90g) powdered sugar
+- 1½ cups (180g) flour
+- ¾ cup (90g) powdered sugar
 
 **Directions**
 1. Whisk the oil, turmeric, and ginger in a large bowl. Let sit for about 30 seconds so the spices dissolve.
@@ -646,18 +646,18 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Pumpkin Chocolate Chip Cookies
 
 **Ingredients**
-- 1⅓ cups (~305g) canned pumpkin
-- ¾ cup (~150g) sugar
-- ½ cup (~100g) oil
+- 1⅓ cups (305g) canned pumpkin
+- ¾ cup (150g) sugar
+- ½ cup (100g) oil
 - 1 large egg
 - 1 tsp baking soda
 - 1 tsp milk
-- 2 cups (~240g) all-purpose flour
+- 2 cups (240g) all-purpose flour
 - 2 tsp baking powder
 - 2 tsp ground cinnamon
 - ½ tsp salt
-- 2 cups (~340g) semisweet chocolate chips
-- ½ cup (~60g) chopped walnuts
+- 2 cups (340g) semisweet chocolate chips
+- ½ cup (60g) chopped walnuts
 - 1 Tbsp vanilla extract
 
 **Directions**
@@ -677,16 +677,16 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Chocolate Ice Cream
 
 **Ingredients**
-- ¾ cup (~65g) cocoa powder
-- ½ cup (~100g) sugar
-- ⅓ cup (~70g) brown sugar
+- ¾ cup (65g) cocoa powder
+- ½ cup (100g) sugar
+- ⅓ cup (70g) brown sugar
 - Pinch of salt
-- 1 cup (~225g) whole milk
-- 2 cups (~455g) heavy cream
+- 1 cup (225g) whole milk
+- 2 cups (455g) heavy cream
 - ½ Tbsp vanilla extract
 
 **Additions**
-- ⅓ cup (~90g) peanut butter
+- ⅓ cup (90g) peanut butter
 
 **Directions**
 1. Sift and whisk the cocoa, sugar, brown sugar, and salt.
@@ -700,12 +700,12 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Lemon Gingersnap Ice Cream
 
 **Ingredients**
-- 1 cup (~225g) whole milk
-- 2 cups (~455g) heavy cream
-- ¾ cup (~150g) sugar
+- 1 cup (225g) whole milk
+- 2 cups (455g) heavy cream
+- ¾ cup (150g) sugar
 - ½ cup collagen powder
 - Pinch of salt
-- ¼ cup (~60g) lemon juice
+- ¼ cup (60g) lemon juice
 - 3 Tbsp lemon zest
 - ¾ cup crushed gingersnaps
 
@@ -729,7 +729,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 2 Tbsp sesame seeds
 - 1 tsp sugar
 - ½ tsp salt
-- 1 cup (~200g) neutral oil (avocado, vegetable, canola, etc.)
+- 1 cup (200g) neutral oil (avocado, vegetable, canola, etc.)
 
 **Directions**
 1. Mix everything except the oil in a large heatproof bowl.
@@ -745,7 +745,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Green Smoothie
 
 **Ingredients**
-- 1½ cups (~355g) coconut water
+- 1½ cups (355g) coconut water
 - 2 cups spinach
 - 1 frozen banana
 - 1 cup frozen mango
@@ -765,9 +765,9 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Cheese Crackers
 
 **Ingredients**
-- 2 cups (~225g) shredded cheese
+- 2 cups (225g) shredded cheese
 - ¼ cup butter
-- ¾ cup (~90g) flour
+- ¾ cup (90g) flour
 - ½ tsp salt
 - ¼ tsp garlic powder
 - 1+ Tbsp milk or water
@@ -808,18 +808,18 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Maple Pecan Bars | GF
 
 **Crust**
-- 1½ cups (~180g) gluten-free flour
-- ⅓ cup (~65g) sugar
+- 1½ cups (180g) gluten-free flour
+- ⅓ cup (65g) sugar
 - ¼ tsp salt
 - 8 Tbsp butter, room temp
 
 **Pecan Filling**
 - 2 eggs
-- ⅔ cup (~210g) maple syrup
-- ⅔ cup (~140g) brown sugar
+- ⅔ cup (210g) maple syrup
+- ⅔ cup (140g) brown sugar
 - 2 tsp vanilla extract
 - 1⅓ Tbsp butter, room temp
-- 1⅓ cups (~155g) pecans, broken, plus a few for the top
+- 1⅓ cups (155g) pecans, broken, plus a few for the top
 
 **Directions**
 1. Preheat the oven to 375°F. Line an 8x8" pan with parchment, leaving an overhang so you can lift the bars out.
@@ -843,12 +843,12 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Nut Butter Balls
 
 **Ingredients**
-- 1 cup (~90g) oats
-- ⅔ cup (~55g) shredded coconut
-- ½ cup (~135g) nut butter
-- ½ cup (~50g) ground flaxseeds
-- ½ cup (~85g) chocolate chips
-- ⅓ cup (~105g) syrup
+- 1 cup (90g) oats
+- ⅔ cup (55g) shredded coconut
+- ½ cup (135g) nut butter
+- ½ cup (50g) ground flaxseeds
+- ½ cup (85g) chocolate chips
+- ⅓ cup (105g) syrup
 - 2 Tbsp melted coconut oil
 - 1 tsp vanilla
 - ½ tsp salt
@@ -862,14 +862,14 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Olive Oil Brownies
 
 **Ingredients**
-- 1 cup (~200g) sugar
-- ¾ cup (~90g) flour
-- ⅔ cup (~55g) cocoa powder
-- ½ cup (~60g) powdered sugar
-- ½ cup (~85g) chocolate chips
+- 1 cup (200g) sugar
+- ¾ cup (90g) flour
+- ⅔ cup (55g) cocoa powder
+- ½ cup (60g) powdered sugar
+- ½ cup (85g) chocolate chips
 - ¾ tsp salt
 - 2 eggs
-- ½ cup (~110g) olive oil
+- ½ cup (110g) olive oil
 - 2 Tbsp water
 - ½ tsp vanilla
 
@@ -885,14 +885,14 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Peanut Butter Protein Bars | GF
 
 **Ingredients**
-- 1¼ cups (~110g) oat flour
+- 1¼ cups (110g) oat flour
 - ¼ cup vanilla protein powder
 - ¼ tsp salt
-- ½ cup (~135g) natural peanut butter
-- ⅓ cup (~110g) honey
+- ½ cup (135g) natural peanut butter
+- ⅓ cup (110g) honey
 - 1 tsp vanilla extract
 - 2 Tbsp melted coconut oil
-- ¾ cup (~130g) mini chocolate chips
+- ¾ cup (130g) mini chocolate chips
 
 **Directions**
 1. Mix the oat flour, protein powder, and salt in a large bowl.
@@ -912,7 +912,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 **Ingredients**
 - 1 pint cherry tomatoes
 - 3 cloves garlic, smashed
-- ½ cup (~110g) extra virgin olive oil
+- ½ cup (110g) extra virgin olive oil
 - Salt and pepper, to taste
 - Crushed red pepper flakes
 - 1 (8 oz) block feta

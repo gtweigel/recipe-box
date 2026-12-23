@@ -91,9 +91,7 @@ section.cat h2{padding-top:0}
 .ing .tick[aria-checked=true]{color:var(--bg)}
 #reset.off{visibility:hidden}
 .ing .amt{flex:0 0 5.6em;font-weight:700}
-.ing .amt .est{font-weight:400;color:var(--mute)}
 .ing .nm{flex:1}
-.note{font-size:14px;color:var(--mute);margin:10px 0 0}
 .steps li{display:flex;gap:12px;padding:4px 0 6px;line-height:1.55}
 .steps li.top{padding-top:18px;font-size:19px}
 .steps li.top ~ li.top{border-top:1px solid var(--line);margin-top:12px}
@@ -146,7 +144,6 @@ section.cat h2{padding-top:0}
       <div class="ingcol">
         <h2>Ingredients</h2>
         <div id="r-ing"></div>
-        <p class="note" id="gnote" hidden>~ means estimated from standard cup weights. Butter and spoon amounts stay as volume.</p>
       </div>
       <div>
         <h2>Directions</h2>
@@ -243,7 +240,7 @@ function toVol(g, name){
   if (c * 16 >= 1) return frac(c * 16) + ' Tbsp';
   return frac(c * 48) + ' tsp';
 }
-const AMT = /^((?:\d+(?:\.\d+)?\s*)?[¼½¾⅓⅔⅛]?)(\+?)\s+(cups?|Tbsp|tsp|oz|lb)\b\.?\s*(?:\((~?)(\d+)\s*g\+?\))?\s*(.*)$/;
+const AMT = /^((?:\d+(?:\.\d+)?\s*)?[¼½¾⅓⅔⅛]?)(\+?)\s+(cups?|Tbsp|tsp|oz|lb)\b\.?\s*(?:\(~?(\d+)\s*g\+?\))?\s*(.*)$/;
 
 const SP = { cup: 1, cups: 1, Tbsp: 1/16, tsp: 1/48 };
 const qty = q => q.split(/\s+/).reduce((a, p) => a + (FR[p] ?? (p.length > 1 && FR[p.slice(-1)] != null ? parseFloat(p) + FR[p.slice(-1)] : parseFloat(p) || 0)), 0);
@@ -252,24 +249,24 @@ function ingredient(text, grams){
   let m = text.match(/^((?:\d+\s*)?[¼½¾⅓⅔⅛]?)\s+(cups?|Tbsp|tsp)\s*\+\s*((?:\d+\s*)?[¼½¾⅓⅔⅛]?)\s+(cups?|Tbsp|tsp)\b\.?\s+(.*)$/);
   if (m && m[1].trim() && m[3].trim()){
     const name = m[5], hit = CUP.find(([re]) => re.test(name.split(/[,(]/)[0]));
-    if (grams && hit && hit[1] && !isButter(name)) return { amt: '<span class="est">~</span>' + roundG((qty(m[1].trim()) * SP[m[2]] + qty(m[3].trim()) * SP[m[4]]) * hit[1]) + 'g', nm: esc(name) };
+    if (grams && hit && hit[1] && !isButter(name)) return { amt: roundG((qty(m[1].trim()) * SP[m[2]] + qty(m[3].trim()) * SP[m[4]]) * hit[1]) + 'g', nm: esc(name) };
     return { amt: esc(m[1].trim() + ' ' + m[2]) + '<br>+ ' + esc(m[3].trim() + ' ' + m[4]), nm: esc(name) };
   }
   m = text.match(AMT);
   if (m && m[1].trim()){
-    const q = m[1].trim(), plus = m[2], unit = m[3], est = m[4], g = m[5];
-    let name = m[6];
+    const q = m[1].trim(), plus = m[2], unit = m[3], g = m[4];
+    let name = m[5];
     // "1 Tbsp (or more) oil" reads as "oil (or more)"
     const pq = name.match(/^(\([^)]*\))\s*(.+)/); if (pq) name = pq[2] + ' ' + pq[1];
     const vol = q + plus + ' ' + unit;
     let out = null;
     if (grams && !isButter(name) && unit !== 'tsp' && unit !== 'Tbsp' && !/^\+|^&? ?\d/.test(name)){
-      if (g) out = (est ? '<span class="est">~</span>' : '') + esc(g + 'g' + plus);
+      if (g) out = esc(g + 'g' + plus);
       else if (/^cups?$/.test(unit)){
         const hit = CUP.find(([re]) => re.test(name.split(/[,(]/)[0]));
         if (hit && hit[1]){
           const num = q.split(/\s+/).reduce((a, p) => a + (FR[p] ?? (p.length > 1 && FR[p.slice(-1)] != null ? parseFloat(p) + FR[p.slice(-1)] : parseFloat(p) || 0)), 0);
-          out = '<span class="est">~</span>' + roundG(num * hit[1]) + 'g' + esc(plus);
+          out = roundG(num * hit[1]) + 'g' + esc(plus);
         }
       }
     }
@@ -277,7 +274,7 @@ function ingredient(text, grams){
   }
   if ((m = text.match(/^(\d+)\s*g\s+(.+)/))){
     const v = grams ? null : toVol(+m[1], m[2]);
-    return { amt: v ? '<span class="est">~</span>' + esc(v) : esc(m[1] + 'g'), nm: esc(m[2]) };
+    return { amt: v ? esc(v) : esc(m[1] + 'g'), nm: esc(m[2]) };
   }
   if ((m = text.match(/^((?:\d+\s*)?[¼½¾⅓⅔⅛]|\d+)(\+?)\s+(.+)/))) return { amt: esc(m[1] + m[2]), nm: esc(m[3]) };
   if ((m = text.match(/^(pinch|handful|dash|splash) of\s+(.+)/i))) return { amt: esc(m[1].toLowerCase()), nm: esc(m[2]) };
@@ -331,14 +328,10 @@ function renderRecipe(){
   document.title = r.title;
   $('u-cups').setAttribute('aria-pressed', String(!grams));
   $('u-grams').setAttribute('aria-pressed', String(grams));
-  let k = 0, anyEst = false;
   $('r-ing').innerHTML = r.ing.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="ing">' + g.items.map(it => {
-    const x = ingredient(it, grams), i = k++;
-    if (x.amt.includes('class="est"')) anyEst = true;
+    const x = ingredient(it, grams);
     return `<li><span class="amt">${x.amt}</span><span class="nm">${x.nm}</span></li>`;
   }).join('') + '</ul>').join('');
-  $('gnote').hidden = !anyEst;
-  $('gnote').textContent = grams ? '~ means estimated from standard cup weights. Butter and spoon amounts stay as volume.' : '~ means estimated from the gram weights. Weigh when you can.';
   let s = 0, nowSet = false;
   $('r-dir').innerHTML = r.dir.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="steps">' + g.steps.map(st => {
     const cls = st.d ? 'd' + st.d : 'top';
