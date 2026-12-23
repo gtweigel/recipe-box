@@ -362,14 +362,23 @@ function toggle(el){
 
 /* ---------- share or copy as plain text ---------- */
 function recipeText(r){
-  // gram-only amounts get a cup estimate too, for people without a scale
-  const item = it => { const m = it.match(/^(\d+)\s*g\s+(.+)/), v = m && toVol(+m[1], m[2]); return '- ' + (v ? m[1] + 'g (~' + v + ') ' + m[2] : it); };
-  const step = st => '   '.repeat(st.d) + (st.n ? st.n + '. ' : '- ') + st.t;
+  // same amounts as on screen, so it follows the Cups / Grams switch
+  const plain = h => { const el = document.createElement('div'); el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent; };
+  const item = it => { if (/^(pinch|handful|dash|splash) of/i.test(it)) return '- ' + it; const x = ingredient(it, grams); return '- ' + plain((x.amt ? x.amt + ' ' : '') + x.nm); };
+  // sub-steps run on after their step: indents wrap badly in texts and email
+  const steps = list => {
+    const out = [];
+    for (const st of list){
+      if (!st.d || !out.length) out.push((st.n ? st.n + '. ' : '- ') + st.t);
+      else { const i = out.length - 1; out[i] += (/[.!?:)]$/.test(out[i]) ? ' ' : list[list.indexOf(st) - 1].d ? '. ' : ': ') + st.t; }
+    }
+    return out;
+  };
   const block = (name, lines) => (name ? name + '\n' : '') + lines.join('\n');
   return [
     r.title,
     'INGREDIENTS', ...r.ing.map(g => block(g.name, g.items.map(item))),
-    'DIRECTIONS', ...r.dir.map(g => block(g.name, g.steps.map(step))),
+    'DIRECTIONS', ...r.dir.map(g => block(g.name, steps(g.steps))),
     ...(r.src ? ['Source: ' + r.src] : [])
   ].join('\n\n').replace(/^(INGREDIENTS|DIRECTIONS)\n\n/gm, '$1\n');
 }
