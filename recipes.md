@@ -2,11 +2,11 @@
 
 ## Contents
 
-**Bread:** Banana Bread · Focaccia · Pizza Dough · Sourdough Bread · Spinach & Feta Rolls
+**Bread:** Banana Bread | GF · Focaccia · Pizza Dough · Sourdough Bread · Spinach & Feta Rolls
 
 **Breakfast:** Almond Flour Waffles | GF · Blueberry Muffins | GF · Chocolate Chip Pancakes · Cinnamon Rolls · Sourdough Waffles
 
-**Cakes & pies:** Bourbon Brûlée Pumpkin Pie · Chocolate Orange Olive Oil Cake · Cinnamon Sugar Apple Cake · Flourless Chocolate Cake · Pumpkin Olive Oil Cake
+**Cakes & pies:** Bourbon Brûlée Pumpkin Pie · Chocolate Orange Olive Oil Cake · Cinnamon Sugar Apple Cake · Flourless Chocolate Cake | GF · Pumpkin Olive Oil Cake
 
 **Cookies:** Chocolate Chip Cookies · Ginger White Chocolate Cookies · Lemon Turmeric Crinkle Cookies · Mint Chocolate Crinkle Cookies · Pumpkin Chocolate Chip Cookies
 
@@ -26,7 +26,7 @@
 
 # Bread
 
-## Banana Bread
+## Banana Bread | GF
 
 **Ingredients**
 - 2 cups (190g) almond flour
@@ -110,18 +110,18 @@
    1. Divide the dough in half.
    2. Roll one half into a ball and put it in a quart container. Cover with a towel.
    3. Freeze the other half.
+      1. If frozen, thaw in the fridge for 6-10 hours, then let sit at room temp for 1-2+ hours, until soft.
    4. Cold proof for 12 hours.
       1. Anywhere from 6 hours to 3 days works.
-5. Bake
+5. Make sauce
+   1. Whisk the tomato paste, olive oil, spices, and water until smooth.
+6. Bake
    1. Preheat the oven to 450°F with a baking stone in the upper third.
    2. Split the dough in 2.
    3. Stretch each piece into a round on parchment dusted with rice flour, keeping the air pockets.
-   4. Add toppings.
+   4. Add the sauce and toppings.
    5. Slide the pizza, still on its parchment, onto the stone.
    6. Bake for 25 minutes.
-
-**Pizza Sauce**
-6. Whisk the tomato paste, olive oil, spices, and water until smooth.
 
 ## Sourdough Bread
 
@@ -165,7 +165,7 @@
 
 **Ingredients**
 - 1 shallot (or ½ onion)
-- 3 garlic cloves
+- 3 cloves garlic
 - 3 cups spinach
 - Mixed herbs, salt, and pepper
 - ½ cup (120g) water
@@ -351,7 +351,7 @@
 - 2 Tbsp powdered sugar
 - 1 Tbsp bourbon
 - 1 Tbsp maple syrup
-- ½ tsp vanilla
+- ½ tsp vanilla extract
 
 **Directions**
 1. Preheat the oven to 350°F. Lightly coat a 9" deep-dish pie plate with cooking spray.
@@ -418,7 +418,7 @@
 - ⅓ cup (65g) oil
 - 1 egg
 - 1 cup (225g) milk & 1 Tbsp white vinegar
-- 1 tsp vanilla
+- 1 tsp vanilla extract
 - 1 tsp baking soda
 - ½ tsp salt
 - 2½ cups (300g) flour
@@ -437,7 +437,7 @@
 5. Mix the topping ingredients and spread evenly over the batter.
 6. Bake for 45 minutes.
 
-## Flourless Chocolate Cake
+## Flourless Chocolate Cake | GF
 
 **Cake**
 - 2 cups (340g) chocolate chips
@@ -571,7 +571,7 @@
 2. Whisk in the sugars, then the egg and molasses, until smooth.
 3. Whisk in the baking soda and salt until no lumps remain.
 4. Stir in the flour until just combined, then fold in the white chocolate chips.
-5. Scoop into 12 balls (2 Tbsp each), cover, and chill for at least 30 minutes, or overnight.
+5. Scoop into about 20 balls (2 Tbsp each), cover, and chill for at least 30 minutes, or overnight.
    1. To freeze, freeze the balls on a sheet, then bag them for up to 3 months.
 6. Preheat the oven to 350°F. Line two baking sheets with parchment.
    1. If frozen, 325°F.
@@ -590,7 +590,7 @@
 - 2 Tbsp lemon juice
 - 4 oz cream cheese
 - 1 egg
-- 1 tsp vanilla
+- 1 tsp vanilla extract
 - ¾ tsp baking soda
 - ½ tsp salt
 - 1½ cups (180g) flour
@@ -724,7 +724,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 ## Chili Oil
 
 **Ingredients**
-- 5 garlic cloves, finely chopped
+- 5 cloves garlic, finely chopped
 - ¼ cup chili flakes
 - 2 Tbsp sesame seeds
 - 1 tsp sugar
@@ -736,7 +736,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 2. Heat the oil in a saucepan over medium-low heat until small bubbles appear.
    1. Don't let it get too hot, or it will burn the garlic and chili.
 3. Turn off the heat. Carefully pour the oil over the bowl and mix well.
-4. Let cool, then store in the fridge.
+4. Let cool, then store in the fridge. Use within 4 days, or freeze.
 
 ---
 
@@ -850,7 +850,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - ½ cup (85g) chocolate chips
 - ⅓ cup (105g) syrup
 - 2 Tbsp melted coconut oil
-- 1 tsp vanilla
+- 1 tsp vanilla extract
 - ½ tsp salt
 
 **Directions**
@@ -871,7 +871,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 2 eggs
 - ½ cup (110g) olive oil
 - 2 Tbsp water
-- ½ tsp vanilla
+- ½ tsp vanilla extract
 
 **Directions**
 1. Preheat the oven to 325°F. Grease an 8x8" pan with butter, line it with parchment, and grease the parchment.
@@ -922,7 +922,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 
 **Directions**
 1. Preheat the oven to 400°F.
-2. Toss the tomatoes, garlic, and most of the olive oil in a large ovenproof skillet or medium baking dish. Season with salt and red pepper flakes.
+2. Toss the tomatoes, garlic, and most of the olive oil in a large ovenproof skillet or medium baking dish. Season with salt, pepper, and red pepper flakes.
 3. Set the feta in the center. Drizzle with the pesto and the rest of the olive oil.
 4. Bake for 40-45 minutes, until the tomatoes burst and the feta is golden.
 5. Meanwhile, cook the pasta in salted boiling water according to the package.
@@ -1005,9 +1005,11 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 1. Add everything to the Instant Pot.
 2. Cook on manual high pressure for 5 minutes.
    1. If frozen, 15 minutes.
-   2. If using a slow cooker, cook for 4 hours on high or 6 hours on low. If frozen, 6 hours on high.
+   2. If using a slow cooker, cook for 4 hours on high or 6 hours on low. Thaw the chicken first.
 3. Let the pressure release naturally for 10 minutes.
-4. Shred the chicken.
+4. Check that the thickest piece reads 165°F.
+   1. If under 165°F, keep cooking and check again.
+5. Shred the chicken.
 
 ## White Bean & Bacon Pasta
 
