@@ -526,7 +526,7 @@
 - 1 cup (100g) nuts
 - 3 cups (375g) flour
 - 1 Tbsp (12g) baking powder
-- 1 tsp (6g) table salt (or 2 tsp Diamond kosher)
+- 1 tsp (6g) salt
 - 1 cup (200g) sugar
 - 1 cup (213g) brown sugar
 - 2 tsp (10g) vanilla extract
@@ -552,16 +552,16 @@
 ## Ginger White Chocolate Cookies
 
 **Ingredients**
-- 10 Tbsp unsalted butter (1 stick + 2 Tbsp)
+- 10 Tbsp butter (1 stick + 2 Tbsp)
 - 2 tsp ground ginger
-- ½ tsp ground cinnamon
-- ½ cup (107g) dark brown sugar, packed
+- ½ tsp cinnamon
+- ½ cup (107g) dark brown sugar
 - ⅓ cup (67g) sugar
-- 1 large egg
+- 1 egg
 - 1 Tbsp molasses
 - ½ tsp baking soda
-- ½ tsp table salt (or 1 tsp Diamond kosher)
-- 1¾ cups (220g) all-purpose flour
+- ½ tsp salt
+- 1¾ cups (220g) flour
 - 1 cup (170g) white chocolate chips
 
 **Directions**
@@ -583,7 +583,7 @@
 
 **Ingredients**
 - 3 Tbsp olive oil
-- ½ tsp ground turmeric
+- ½ tsp turmeric
 - ½ tsp ground ginger
 - ¾ cup (150g) sugar
 - 2 Tbsp lemon zest (2 lemons)
@@ -649,14 +649,14 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 1⅓ cups (305g) canned pumpkin
 - ¾ cup (150g) sugar
 - ½ cup (100g) oil
-- 1 large egg
+- 1 egg
 - 1 tsp baking soda
 - 1 tsp milk
-- 2 cups (240g) all-purpose flour
+- 2 cups (240g) flour
 - 2 tsp baking powder
-- 2 tsp ground cinnamon
+- 2 tsp cinnamon
 - ½ tsp salt
-- 2 cups (340g) semisweet chocolate chips
+- 2 cups (340g) chocolate chips
 - ½ cup (60g) chopped walnuts
 - 1 Tbsp vanilla extract
 
@@ -912,9 +912,9 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 **Ingredients**
 - 1 pint cherry tomatoes
 - 3 cloves garlic, smashed
-- ½ cup (110g) extra virgin olive oil
+- ½ cup (110g) olive oil
 - Salt and pepper, to taste
-- Crushed red pepper flakes
+- Red pepper flakes
 - 1 (8 oz) block feta
 - 1 Tbsp pesto
 - 10 oz pasta
@@ -933,20 +933,20 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 **Ingredients**
 - 1 Tbsp (or more) vegetable oil
 - 2 lb beef chuck stew meat, cut into 1" cubes
-- 1 medium yellow onion, chopped
+- 1 onion, chopped
 - 2 carrots, peeled and cut into rounds
 - 2 stalks celery, chopped
-- Kosher salt and black pepper
+- Salt and pepper
 - 3 cloves garlic, finely chopped
 - ¼ cup tomato paste
 - 6 cups low-sodium beef broth
 - 1 cup red wine
 - 1 Tbsp Worcestershire sauce
-- 2 fresh thyme sprigs
+- 2 thyme sprigs
 - 2 bay leaves
 - 1 lb baby potatoes, halved
 - 1 cup frozen peas
-- ¼ cup chopped fresh parsley
+- ¼ cup chopped parsley
 
 **Directions**
 1. Heat the oil in a large Dutch oven or heavy pot over medium heat.
@@ -999,7 +999,7 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 - 2 tsp turmeric
 - 1 tsp paprika
 - ½ tsp ground ginger
-- ½ tsp black pepper
+- ½ tsp pepper
 
 **Directions**
 1. Add everything to the Instant Pot.
@@ -1016,12 +1016,12 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 **Ingredients**
 - ⅔ package bacon
 - Pasta (fettuccine or other wide pasta)
-- ½ white onion, diced
+- ½ onion, diced
 - Olive oil
 - 2-3 spoonfuls garlic
 - 1 can coconut milk
 - ⅓ cup pesto
-- 1 can cannellini (white) beans, drained
+- 1 can cannellini beans, drained
 - 3 handfuls spinach
 - ⅓ cup goat cheese (or parmesan)
 - Handful of chopped parsley
