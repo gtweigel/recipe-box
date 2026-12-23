@@ -71,10 +71,11 @@ section.cat{padding-top:36px}
 #wake{border:0;background:var(--soft);border-radius:10px;min-height:44px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--mute)}
 #wake[aria-pressed=true]{color:var(--acc);font-weight:700}
 #wake svg{width:20px;height:20px;flex:none}
-@media(max-width:359px){#wake span{display:none}#wake{padding:0 10px}}
-.send{display:flex;gap:10px;margin-top:16px}
-.send button{border:0;background:var(--soft);border-radius:10px;min-height:44px;padding:0 16px;display:flex;align-items:center;gap:8px;font-size:16px;color:var(--acc)}
-.send svg{width:20px;height:20px;flex:none}
+@media(max-width:399px){#wake span{display:none}#wake{padding:0 10px}}
+#share{border:0;background:none;min-width:44px;min-height:44px;padding:0;margin-right:-10px;display:grid;place-items:center;color:var(--acc)}
+#share svg{width:23px;height:23px}
+#recipe .bar{gap:6px}
+@media(max-width:480px){#recipe .seg button{padding:6px 10px}}
 .cols{display:grid;gap:8px 48px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:780px){.cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
 .cols h2,section.cat h2{font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);padding:40px 0 10px;border-bottom:2px solid var(--acc)}
@@ -131,14 +132,11 @@ section.cat h2{padding-top:0}
         <button id="u-cups" aria-pressed="true">Cups</button>
         <button id="u-grams" aria-pressed="false">Grams</button>
       </div>
+      <button id="share" aria-label="Share recipe" title="Share recipe"></button>
     </div>
     <div class="head">
       <p class="kicker" id="r-cat"></p>
       <h1 id="r-title"></h1>
-      <div class="send">
-        <button id="share" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>Share</button>
-        <button id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span id="copy-t" aria-live="polite">Copy</span></button>
-      </div>
     </div>
     <div class="cols">
       <div class="ingcol">
@@ -353,7 +351,7 @@ function toggle(el){
   if (document.activeElement === document.body) document.querySelector('#recipe ' + k)?.focus({ preventScroll: true });
 }
 
-/* ---------- share or copy as plain text ---------- */
+/* ---------- share as plain text ---------- */
 function recipeText(r){
   // same amounts as on screen, so it follows the Cups / Grams switch
   const plain = h => { const el = document.createElement('div'); el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent; };
@@ -375,24 +373,18 @@ function recipeText(r){
     ...(r.src ? ['Source: ' + r.src] : [])
   ].join('\n\n').replace(/^(INGREDIENTS|DIRECTIONS)\n\n/gm, '$1\n');
 }
-let copyT = 0;
-async function copyRecipe(){
-  const text = recipeText(cur);
-  let ok = false;
-  try { await navigator.clipboard.writeText(text); ok = true; }
-  catch (e) {
-    const a = document.createElement('textarea');
-    a.value = text; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
-    document.body.append(a); a.select();
-    try { ok = document.execCommand('copy'); } catch (e) {}
-    a.remove();
-  }
-  $('copy-t').textContent = ok ? 'Copied' : 'Couldn’t copy';
-  clearTimeout(copyT); copyT = setTimeout(() => { $('copy-t').textContent = 'Copy'; }, 2000);
-}
+const SHARE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>';
+$('share').innerHTML = SHARE;
 async function shareRecipe(){
-  try { await navigator.share({ title: cur.title, text: recipeText(cur) }); }
-  catch (e) { if (e.name !== 'AbortError' && e.name !== 'InvalidStateError') copyRecipe(); }
+  const text = recipeText(cur);
+  if (navigator.share){
+    try { await navigator.share({ title: cur.title, text }); return; }
+    catch (e) { if (e.name === 'AbortError' || e.name === 'InvalidStateError') return; }
+  }
+  // no share sheet (some desktop browsers): copy instead and flash a check
+  try { await navigator.clipboard.writeText(text); } catch (e) { return; }
+  const b = $('share'), say = (html, t) => { b.innerHTML = html; b.title = t; b.setAttribute('aria-label', t); };
+  say(CHECK, 'Copied'); setTimeout(() => say(SHARE, 'Share recipe'), 2000);
 }
 
 /* ---------- keep the screen on ---------- */
@@ -440,9 +432,7 @@ $('u-grams').addEventListener('click', () => { grams = true; store.set('rb.grams
 $('wake').addEventListener('click', () => { wakeWanted = !(lock || vidOK); store.set('rb.wake', wakeWanted); if (wakeWanted) wakeOn(); else wakeOff(); });
 function toCat(id){ const el = $(id); if (!el) return; const bar = document.querySelector('#home .bar'); scrollTo({ top: el.getBoundingClientRect().top + scrollY - bar.offsetHeight + 6 }); }
 $('cats').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); toCat(a.dataset.c); });
-$('share').hidden = !navigator.share;
 $('share').addEventListener('click', shareRecipe);
-$('copy').addEventListener('click', copyRecipe);
 addEventListener('hashchange', route);
 
 /* ---------- load ---------- */
