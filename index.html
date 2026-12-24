@@ -59,7 +59,7 @@ section.cat{padding-top:36px}
 .empty{color:var(--mute);padding:30px 0}
 
 /* recipe */
-#back{border:0;background:none;padding:8px 10px 8px 0;font-size:17px;color:var(--acc);min-height:44px;display:flex;align-items:center;gap:4px}
+#back,#t-back{border:0;background:none;padding:8px 10px 8px 0;font-size:17px;color:var(--acc);min-height:44px;display:flex;align-items:center;gap:4px}
 .spacer{flex:1}
 .seg{display:flex;background:var(--soft);border-radius:10px;padding:3px}
 .seg button{border:0;background:none;padding:6px 12px;border-radius:8px;font-size:15px;min-height:38px;color:var(--mute)}
@@ -68,10 +68,10 @@ section.cat{padding-top:36px}
 .head .kicker{color:var(--mute);font-size:15px;letter-spacing:.04em;margin:0 0 8px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:12px;font-size:15px;color:var(--mute)}
 .meta button{border:0;background:none;padding:6px 0;color:var(--acc);font-size:15px;min-height:36px}
-#wake{border:0;background:var(--soft);border-radius:10px;min-height:44px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--mute)}
-#wake[aria-pressed=true]{color:var(--acc);font-weight:700}
-#wake svg{width:20px;height:20px;flex:none}
-@media(max-width:399px){#wake span{display:none}#wake{padding:0 10px}}
+.wake{border:0;background:var(--soft);border-radius:10px;min-height:44px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:15px;color:var(--mute)}
+.wake[aria-pressed=true]{color:var(--acc);font-weight:700}
+.wake svg{width:20px;height:20px;flex:none}
+@media(max-width:399px){.wake span{display:none}.wake{padding:0 10px}}
 #share{border:0;background:none;min-width:44px;min-height:44px;padding:0;margin-right:-10px;display:grid;place-items:center;color:var(--acc)}
 #share svg{width:23px;height:23px}
 #recipe .bar{gap:6px}
@@ -106,6 +106,23 @@ section.cat h2{padding-top:0}
 .steps li.now{background:var(--now)}
 .done{opacity:.38}
 .ing li.done .nm,.ing li.done .amt{text-decoration:line-through;text-decoration-thickness:1px}
+/* fold timer */
+.tlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:var(--soft);color:var(--acc);text-decoration:none;font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.tlink svg{width:19px;height:19px;flex:none}
+.tlink.due{background:var(--acc);color:var(--bg)}
+#home .tlink{margin-top:8px}
+.tlink.bare{padding:0 13px}
+.steps li.top .tlink{margin:-8px 0 -8px 12px;vertical-align:middle}
+#timer .face{max-width:440px;margin:0 auto;padding:clamp(48px,20vh,180px) 0 0;text-align:center}
+#t-title{font-size:24px;letter-spacing:0;line-height:1.2;font-weight:400;color:var(--mute)}
+#t-big{font-size:clamp(76px,25vw,116px);line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em;margin:4px 0}
+#t-big.word{font-size:clamp(56px,18vw,84px);line-height:1.5}
+#t-go{display:block;width:100%;min-height:68px;margin-top:44px;padding:10px 18px;border:0;border-radius:16px;background:var(--acc);color:var(--bg);font-size:21px;font-weight:700}
+#t-sound{display:block;width:100%;min-height:56px;margin-top:28px;padding:10px 16px;border:2px solid var(--acc);border-radius:14px;background:none;color:var(--acc);font-weight:700}
+#t-more{border:0;background:none;min-width:44px;min-height:44px;padding:0;margin-right:-10px;display:grid;place-items:center;color:var(--acc)}
+#t-more svg{width:24px;height:24px}
+#t-menu{position:absolute;right:var(--pad);top:100%;margin-top:6px;background:var(--soft);border-radius:12px;padding:6px;box-shadow:0 6px 24px rgb(0 0 0 / .25)}
+#t-menu button{display:block;width:100%;min-height:48px;padding:0 18px;border:0;background:none;text-align:left}
 .src{margin-top:26px;font-size:15px;color:var(--mute)}
 .src a{color:var(--acc);overflow-wrap:anywhere}
 #msg{padding:40px 0;color:var(--mute)}
@@ -117,6 +134,7 @@ section.cat h2{padding-top:0}
   <div id="home">
     <div class="bar">
       <h1>Recipes</h1>
+      <a class="tlink" href="#timer"></a>
       <input id="q" type="search" placeholder="Search recipes or ingredients" autocomplete="off" aria-label="Search recipes or ingredients">
       <nav class="cats" id="cats" aria-label="Categories"></nav>
     </div>
@@ -127,7 +145,7 @@ section.cat h2{padding-top:0}
     <div class="bar">
       <button id="back" aria-label="All recipes">‹ Recipes</button>
       <span class="spacer"></span>
-      <button id="wake" aria-pressed="false" aria-label="Keep screen on" title="Keep screen on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Awake</span></button>
+      <button class="wake" aria-pressed="false" aria-label="Keep screen on" title="Keep screen on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Awake</span></button>
       <div class="seg" role="group" aria-label="Units">
         <button id="u-cups" aria-pressed="true">Cups</button>
         <button id="u-grams" aria-pressed="false">Grams</button>
@@ -150,6 +168,21 @@ section.cat h2{padding-top:0}
       </div>
     </div>
   </article>
+
+  <section id="timer" hidden>
+    <div class="bar">
+      <button id="t-back">‹ Back</button>
+      <span class="spacer"></span>
+      <button id="t-more" aria-label="More" title="More" aria-expanded="false" aria-controls="t-menu"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+      <div id="t-menu" hidden><button id="t-alt"></button><button id="t-stop"></button></div>
+    </div>
+    <div class="face">
+      <h1 id="t-title"></h1>
+      <div id="t-big" role="timer"></div>
+      <button id="t-go"></button>
+      <button id="t-sound" hidden>Sound is off. Tap to turn it on.</button>
+    </div>
+  </section>
 </main>
 <video id="nos" muted playsinline loop preload="auto"></video>
 
@@ -334,11 +367,12 @@ function renderRecipe(){
   $('r-dir').innerHTML = r.dir.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="steps">' + g.steps.map(st => {
     const cls = st.d ? 'd' + st.d : 'top';
     const n = st.d ? (st.n ? st.n + '.' : '•') : st.n + '.';
-    return `<li class="${cls}"><span class="tick n">${esc(n)}</span><span>${stepHTML(st.t)}</span></li>`;
+    return `<li class="${cls}"><span class="tick n">${esc(n)}</span><span>${stepHTML(st.t)}${/^stretch and fold$/i.test(st.t) ? '<a class="tlink" href="#timer"></a>' : ''}</span></li>`;
   }).join('') + '</ul>').join('');
   const src = $('r-src');
   if (r.src && /^https:\/\//.test(r.src)){ src.hidden = false; src.innerHTML = 'Source: <a href="' + esc(r.src) + '" target="_blank" rel="noopener">' + esc(r.src.replace(/^https:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }
   else src.hidden = true;
+  paintLinks();
 }
 
 
@@ -390,9 +424,10 @@ async function shareRecipe(){
 /* ---------- keep the screen on ---------- */
 let lock = null, vidOK = false, wakeWanted = store.get('rb.wake', true);
 const vid = $('nos');
-function setWake(on){ $('wake').setAttribute('aria-pressed', String(on)); }
+const wakeBtns = document.querySelectorAll('.wake');
+function setWake(on){ wakeBtns.forEach(b => b.setAttribute('aria-pressed', String(on))); }
 async function wakeOn(){
-  if (!cur) return;
+  if (!cur && !onTimer) return;
   try {
     if (!navigator.wakeLock) throw 0;
     lock = await navigator.wakeLock.request('screen');
@@ -405,12 +440,155 @@ async function wakeOn(){
   } catch (e) { setWake(false); }
 }
 function wakeOff(){ try { lock?.release(); } catch (e) {} lock = null; vid.pause(); vidOK = false; setWake(false); }
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && cur && !lock && wakeWanted) wakeOn(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && (cur || onTimer) && !lock && wakeWanted) wakeOn(); });
+
+/* ---------- fold timer ----------
+   A round is saved as a start time, so it survives the app closing.
+   fold-timer.webm is 30 minutes of near silence, then a minute of chimes. Playing it
+   keeps the phone from pausing the app when locked, and the chime needs no script to fire. */
+const FOLDS = 4, REST = 30 * 60e3, STALE = 12 * 3600e3;
+const CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2h5"/></svg>';
+let onTimer = false, from = '', testing = 0;
+// { fold: the fold this round leads to (FOLDS + 1 = all done), at: round start, alerted, prev: for Undo }
+let T = store.get('rb.fold', null);
+const track = new Audio(); track.preload = 'auto';
+let trackReady = null;
+function loadTrack(){
+  // a blob, so it can seek and works offline
+  return trackReady ||= fetch('fold-timer.webm').then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+    .then(b => { track.src = URL.createObjectURL(b); }).catch(e => { trackReady = null; throw e; });
+}
+const phase = () => !T ? 'idle' : T.fold > FOLDS ? 'done' : Date.now() - T.at < REST ? 'rest' : 'due';
+const clock = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const timeOf = ms => new Date(ms).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+function setTimer(t){ T = t; store.set('rb.fold', t); paintTimer(); }
+
+async function playTrack(){
+  const at = T && T.at;
+  try {
+    await loadTrack();
+    if (!T || T.at !== at || T.fold > FOLDS) return;
+    clearTimeout(testing); testing = 0;
+    const pos = (Date.now() - T.at) / 1000;
+    if (track.readyState && pos >= track.duration) return;
+    track.currentTime = pos;
+    if ('mediaSession' in navigator){
+      navigator.mediaSession.metadata = new MediaMetadata({ title: `Fold ${T.fold} of ${FOLDS}`, artist: 'Ready at ' + timeOf(T.at + REST), artwork: [{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }] });
+    }
+    await track.play();
+  } catch (e) {}
+  paintTimer();
+}
+function stopTrack(){ clearTimeout(testing); testing = 0; track.pause(); }
+if ('mediaSession' in navigator){
+  // the lock screen's pause button silences the chime, but can't switch off a round by accident
+  navigator.mediaSession.setActionHandler('pause', () => { if (phase() === 'due') stopTrack(); });
+  navigator.mediaSession.setActionHandler('play', () => { if (T) playTrack(); });
+}
+async function testSound(){
+  try {
+    await loadTrack();
+    track.currentTime = REST / 1000; await track.play();
+    clearTimeout(testing); testing = setTimeout(stopTrack, 3600);
+  } catch (e) {}
+}
+
+function startRound(fold){
+  const prev = T && { fold: T.fold, at: T.at, alerted: T.alerted };
+  clearNote();
+  setTimer({ fold, at: Date.now(), prev });
+  if (fold > FOLDS) stopTrack(); else playTrack();
+}
+async function note(){
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    await reg.showNotification(`Time for fold ${T.fold} of ${FOLDS}`, { tag: 'fold', body: 'The next round starts when you tap done.', icon: 'icons/icon-192.png', vibrate: [400, 200, 400, 200, 400], requireInteraction: true, data: '#timer' });
+  } catch (e) {}
+}
+async function clearNote(){
+  try { (await (await navigator.serviceWorker.ready).getNotifications({ tag: 'fold' })).forEach(n => n.close()); } catch (e) {}
+}
+
+function paintLinks(){
+  const p = phase();
+  const text = p === 'rest' ? clock(T.at + REST - Date.now()) : p === 'due' ? 'Fold now' : '';
+  document.querySelectorAll('.tlink').forEach(a => {
+    if (a.dataset.text === text) return;
+    a.dataset.text = text; a.classList.toggle('due', p === 'due'); a.classList.toggle('bare', !text); a.innerHTML = CLOCK + text; a.setAttribute('aria-label', 'Fold timer ' + text);
+  });
+}
+const put = (id, text) => { const el = $(id); if (el.textContent !== text) el.textContent = text; el.hidden = !text; };
+function paintTimer(){
+  paintLinks();
+  if (!onTimer) return;
+  const p = phase(), now = Date.now(), n = T ? T.fold : 0, undo = T?.prev && now - T.at < 60e3;
+  put('t-title', p === 'idle' ? 'Stretch and fold' : p === 'done' ? `All ${FOLDS} folds` : `Fold ${n} of ${FOLDS}`);
+  put('t-big', p === 'idle' ? clock(REST) : p === 'rest' ? clock(T.at + REST - now) : p === 'due' ? 'Fold now' : 'Done');
+  $('t-big').classList.toggle('word', p === 'due');
+  put('t-go', { idle: 'Start', rest: '', due: 'Done', done: 'New dough' }[p]);
+  put('t-alt', p === 'idle' ? 'Test sound' : undo ? 'Undo' : p === 'rest' ? 'Fold early' : '');
+  put('t-stop', p === 'rest' || p === 'due' ? 'Start over' : '');
+  $('t-more').style.visibility = $('t-alt').hidden && $('t-stop').hidden ? 'hidden' : '';
+  $('t-sound').hidden = !(p === 'rest' && track.paused && now - T.at > 1500);
+}
+function tick(){
+  if (T && Date.now() - T.at > STALE) setTimer(null);
+  const p = phase();
+  if (p === 'due' && !T.alerted){
+    T.alerted = true; store.set('rb.fold', T);
+    if (document.hidden) note(); else navigator.vibrate?.([400, 200, 400]);
+    if (track.paused) playTrack();
+    else if (track.currentTime < REST / 1000 - 2) track.currentTime = REST / 1000;
+  }
+  // the clock is the truth: pull the sound back in line if the phone held it up
+  if (p === 'rest' && !track.paused && !track.seeking && Math.abs(track.currentTime - (Date.now() - T.at) / 1000) > 2) track.currentTime = (Date.now() - T.at) / 1000;
+  paintTimer();
+}
+setInterval(tick, 500);
+track.addEventListener('timeupdate', () => { if (document.hidden) tick(); });
+track.addEventListener('pause', () => paintTimer());
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible') return;
+  if (phase() === 'due') clearNote();
+  if (phase() === 'rest' && track.paused) playTrack();
+  tick();
+});
+$('t-go').addEventListener('click', () => {
+  const p = phase();
+  if (p === 'idle' || p === 'done'){
+    T = null; startRound(1);
+    if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
+  } else if (p === 'due') startRound(T.fold + 1);
+});
+$('t-alt').addEventListener('click', () => {
+  const p = phase();
+  if (p === 'idle') return testSound();
+  if (T.prev && Date.now() - T.at < 60e3){ stopTrack(); setTimer(T.prev); if (phase() === 'rest') playTrack(); }
+  else if (p === 'rest') startRound(T.fold + 1);
+});
+$('t-stop').addEventListener('click', () => {
+  stopTrack(); clearNote(); setTimer(null);
+});
+const menu = open => { $('t-menu').hidden = !open; $('t-more').setAttribute('aria-expanded', String(open)); };
+$('t-more').addEventListener('click', e => { e.stopPropagation(); menu($('t-menu').hidden); });
+document.addEventListener('click', () => menu(false));
+$('t-sound').addEventListener('click', playTrack);
+$('t-back').addEventListener('click', () => { location.hash = from; });
 
 /* ---------- routing ---------- */
 function route(){
   const id = location.hash.slice(1);
   const r = ALL.find(x => x.id === id);
+  if (id === 'timer'){
+    from = cur ? cur.id : ''; cur = null; onTimer = true;
+    document.title = 'Fold timer';
+    $('home').hidden = $('recipe').hidden = true; $('timer').hidden = false;
+    paintTimer(); scrollTo(0, 0);
+    if (wakeWanted) wakeOn();
+    return;
+  }
+  $('timer').hidden = true;
+  if (onTimer){ onTimer = false; if (!r) wakeOff(); }
   if (r){
     const changed = cur !== r; cur = r;
     $('home').hidden = true; $('recipe').hidden = false;
@@ -429,7 +607,7 @@ $('q').addEventListener('input', renderHome);
 $('back').addEventListener('click', () => { location.hash = ''; });
 $('u-cups').addEventListener('click', () => { grams = false; store.set('rb.grams', grams); renderRecipe(); });
 $('u-grams').addEventListener('click', () => { grams = true; store.set('rb.grams', grams); renderRecipe(); });
-$('wake').addEventListener('click', () => { wakeWanted = !(lock || vidOK); store.set('rb.wake', wakeWanted); if (wakeWanted) wakeOn(); else wakeOff(); });
+wakeBtns.forEach(b => b.addEventListener('click', () => { wakeWanted = !(lock || vidOK); store.set('rb.wake', wakeWanted); if (wakeWanted) wakeOn(); else wakeOff(); }));
 function toCat(id){ const el = $(id); if (!el) return; const bar = document.querySelector('#home .bar'); scrollTo({ top: el.getBoundingClientRect().top + scrollY - bar.offsetHeight + 6 }); }
 $('cats').addEventListener('click', e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); toCat(a.dataset.c); });
 $('share').addEventListener('click', shareRecipe);
@@ -441,7 +619,8 @@ fetch('recipes.md', { cache: 'no-cache' })
   .then(md => {
     CATS = parse(md); ALL = CATS.flatMap(c => c.recipes);
     $('cats').innerHTML = CATS.map(c => `<a href="#c-${slug(c.name)}" data-c="c-${slug(c.name)}">${esc(c.name)}</a>`).join('');
-    renderHome(); route();
+    renderHome(); route(); tick();
+    loadTrack().then(() => { if (phase() === 'rest') playTrack(); }).catch(() => {});
   })
   .catch(() => { $('list').innerHTML = '<p id="msg">Couldn’t load the recipes. Open the app once with a connection so it can save itself.</p>'; });
 
