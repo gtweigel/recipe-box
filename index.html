@@ -111,20 +111,18 @@ section.cat h2{padding-top:0}
 .tlink svg{width:19px;height:19px;flex:none}
 .tlink.due{background:var(--acc);color:var(--bg)}
 #home .tlink{margin-top:8px}
-.steps li.top .tlink{margin:8px 0 2px}
-#timer .face{max-width:440px;margin:0 auto;padding:clamp(28px,9vh,84px) 0 0;text-align:center}
-#t-dots{display:flex;justify-content:center;gap:12px;margin:0 0 36px}
-#t-dots i{width:44px;height:44px;border:2px solid var(--line);border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--mute)}
-#t-dots i.on{border-color:var(--acc);color:var(--acc)}
-#t-dots i.ok{background:var(--acc);border-color:var(--acc);color:var(--bg)}
-#t-dots svg{width:20px;height:20px}
-#t-title{font-size:26px;letter-spacing:0;line-height:1.2}
+.tlink.bare{padding:0 13px}
+.steps li.top .tlink{margin:-8px 0 -8px 12px;vertical-align:middle}
+#timer .face{max-width:440px;margin:0 auto;padding:clamp(48px,20vh,180px) 0 0;text-align:center}
+#t-title{font-size:24px;letter-spacing:0;line-height:1.2;font-weight:400;color:var(--mute)}
 #t-big{font-size:clamp(76px,25vw,116px);line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em;margin:4px 0}
-#t-sub{color:var(--mute);margin:8px 0 0}
-#t-go{display:block;width:100%;min-height:68px;margin-top:36px;padding:10px 18px;border:0;border-radius:16px;background:var(--acc);color:var(--bg);font-size:21px;font-weight:700}
+#t-big.word{font-size:clamp(56px,18vw,84px);line-height:1.5}
+#t-go{display:block;width:100%;min-height:68px;margin-top:44px;padding:10px 18px;border:0;border-radius:16px;background:var(--acc);color:var(--bg);font-size:21px;font-weight:700}
 #t-sound{display:block;width:100%;min-height:56px;margin-top:28px;padding:10px 16px;border:2px solid var(--acc);border-radius:14px;background:none;color:var(--acc);font-weight:700}
-.tmin{display:flex;justify-content:center;gap:12px;margin-top:18px}
-.tmin button{border:0;background:none;color:var(--mute);min-height:48px;padding:0 14px;font-size:16px}
+#t-more{border:0;background:none;min-width:44px;min-height:44px;padding:0;margin-right:-10px;display:grid;place-items:center;color:var(--acc)}
+#t-more svg{width:24px;height:24px}
+#t-menu{position:absolute;right:var(--pad);top:100%;margin-top:6px;background:var(--soft);border-radius:12px;padding:6px;box-shadow:0 6px 24px rgb(0 0 0 / .25)}
+#t-menu button{display:block;width:100%;min-height:48px;padding:0 18px;border:0;background:none;text-align:left}
 .src{margin-top:26px;font-size:15px;color:var(--mute)}
 .src a{color:var(--acc);overflow-wrap:anywhere}
 #msg{padding:40px 0;color:var(--mute)}
@@ -175,16 +173,14 @@ section.cat h2{padding-top:0}
     <div class="bar">
       <button id="t-back">‹ Back</button>
       <span class="spacer"></span>
-      <button class="wake" aria-pressed="false" aria-label="Keep screen on" title="Keep screen on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Awake</span></button>
+      <button id="t-more" aria-label="More" title="More" aria-expanded="false" aria-controls="t-menu"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
+      <div id="t-menu" hidden><button id="t-alt"></button><button id="t-stop"></button></div>
     </div>
     <div class="face">
-      <div id="t-dots" role="img"></div>
       <h1 id="t-title"></h1>
       <div id="t-big" role="timer"></div>
-      <p id="t-sub"></p>
       <button id="t-go"></button>
       <button id="t-sound" hidden>Sound is off. Tap to turn it on.</button>
-      <div class="tmin"><button id="t-alt"></button><button id="t-stop">Start over</button></div>
     </div>
   </section>
 </main>
@@ -371,7 +367,7 @@ function renderRecipe(){
   $('r-dir').innerHTML = r.dir.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="steps">' + g.steps.map(st => {
     const cls = st.d ? 'd' + st.d : 'top';
     const n = st.d ? (st.n ? st.n + '.' : '•') : st.n + '.';
-    return `<li class="${cls}"><span class="tick n">${esc(n)}</span><span>${stepHTML(st.t)}${/^stretch and fold$/i.test(st.t) ? '<br><a class="tlink" href="#timer"></a>' : ''}</span></li>`;
+    return `<li class="${cls}"><span class="tick n">${esc(n)}</span><span>${stepHTML(st.t)}${/^stretch and fold$/i.test(st.t) ? '<a class="tlink" href="#timer"></a>' : ''}</span></li>`;
   }).join('') + '</ul>').join('');
   const src = $('r-src');
   if (r.src && /^https:\/\//.test(r.src)){ src.hidden = false; src.innerHTML = 'Source: <a href="' + esc(r.src) + '" target="_blank" rel="noopener">' + esc(r.src.replace(/^https:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }
@@ -452,7 +448,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
    keeps the phone from pausing the app when locked, and the chime needs no script to fire. */
 const FOLDS = 4, REST = 30 * 60e3, STALE = 12 * 3600e3;
 const CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2h5"/></svg>';
-let onTimer = false, from = '', armed = 0, testing = 0;
+let onTimer = false, from = '', testing = 0;
 // { fold: the fold this round leads to (FOLDS + 1 = all done), at: round start, alerted, prev: for Undo }
 let T = store.get('rb.fold', null);
 const track = new Audio(); track.preload = 'auto';
@@ -465,7 +461,7 @@ function loadTrack(){
 const phase = () => !T ? 'idle' : T.fold > FOLDS ? 'done' : Date.now() - T.at < REST ? 'rest' : 'due';
 const clock = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
 const timeOf = ms => new Date(ms).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
-function setTimer(t){ T = t; store.set('rb.fold', t); armed = 0; paintTimer(); }
+function setTimer(t){ T = t; store.set('rb.fold', t); paintTimer(); }
 
 async function playTrack(){
   const at = T && T.at;
@@ -515,38 +511,24 @@ async function clearNote(){
 
 function paintLinks(){
   const p = phase();
-  const text = p === 'rest' ? `Fold ${T.fold} in ${clock(T.at + REST - Date.now())}` : p === 'due' ? `Time for fold ${T.fold}` : 'Fold timer';
+  const text = p === 'rest' ? clock(T.at + REST - Date.now()) : p === 'due' ? 'Fold now' : '';
   document.querySelectorAll('.tlink').forEach(a => {
     if (a.dataset.text === text) return;
-    a.dataset.text = text; a.classList.toggle('due', p === 'due'); a.innerHTML = CLOCK + text;
+    a.dataset.text = text; a.classList.toggle('due', p === 'due'); a.classList.toggle('bare', !text); a.innerHTML = CLOCK + text; a.setAttribute('aria-label', 'Fold timer ' + text);
   });
 }
 const put = (id, text) => { const el = $(id); if (el.textContent !== text) el.textContent = text; el.hidden = !text; };
 function paintTimer(){
   paintLinks();
   if (!onTimer) return;
-  const p = phase(), now = Date.now(), n = T ? T.fold : 0;
-  const dots = Array.from({ length: FOLDS }, (_, i) => i + 1 < n ? `<i class="ok">${CHECK}</i>` : `<i class="${i + 1 === n ? 'on' : ''}">${i + 1}</i>`).join('');
-  if ($('t-dots').dataset.n !== String(n)){ $('t-dots').dataset.n = n; $('t-dots').innerHTML = dots; $('t-dots').setAttribute('aria-label', `${Math.max(0, n - 1)} of ${FOLDS} folds done`); }
-  if (p === 'idle'){
-    put('t-title', 'Stretch and fold'); put('t-big', '30:00');
-    put('t-sub', 'Each round waits for you to tap before the next one starts.');
-    put('t-go', 'Start'); put('t-alt', 'Test sound');
-  } else if (p === 'rest'){
-    put('t-title', `Fold ${n} of ${FOLDS}`); put('t-big', clock(T.at + REST - now));
-    put('t-sub', 'Ready at ' + timeOf(T.at + REST));
-    put('t-go', ''); put('t-alt', T.prev && now - T.at < 60e3 ? 'Undo' : 'Fold early');
-  } else if (p === 'due'){
-    const late = Math.floor((now - T.at - REST) / 60e3);
-    put('t-title', 'Time to fold'); put('t-big', `${n} of ${FOLDS}`);
-    put('t-sub', late ? `Waiting ${late} min` : 'Waiting for you');
-    put('t-go', n < FOLDS ? `Fold ${n} done, start 30 min` : `Fold ${n} done`); put('t-alt', '');
-  } else {
-    put('t-title', 'All folds done'); put('t-big', `${FOLDS} of ${FOLDS}`);
-    put('t-sub', `Finished at ${timeOf(T.at)}. Next: bulk proof.`);
-    put('t-go', 'Start a new dough'); put('t-alt', now - T.at < 60e3 ? 'Undo' : '');
-  }
-  put('t-stop', p === 'rest' || p === 'due' ? (armed ? 'Tap again to start over' : 'Start over') : '');
+  const p = phase(), now = Date.now(), n = T ? T.fold : 0, undo = T?.prev && now - T.at < 60e3;
+  put('t-title', p === 'idle' ? 'Stretch and fold' : p === 'done' ? `All ${FOLDS} folds` : `Fold ${n} of ${FOLDS}`);
+  put('t-big', p === 'idle' ? clock(REST) : p === 'rest' ? clock(T.at + REST - now) : p === 'due' ? 'Fold now' : 'Done');
+  $('t-big').classList.toggle('word', p === 'due');
+  put('t-go', { idle: 'Start', rest: '', due: 'Done', done: 'New dough' }[p]);
+  put('t-alt', p === 'idle' ? 'Test sound' : undo ? 'Undo' : p === 'rest' ? 'Fold early' : '');
+  put('t-stop', p === 'rest' || p === 'due' ? 'Start over' : '');
+  $('t-more').style.visibility = $('t-alt').hidden && $('t-stop').hidden ? 'hidden' : '';
   $('t-sound').hidden = !(p === 'rest' && track.paused && now - T.at > 1500);
 }
 function tick(){
@@ -560,7 +542,6 @@ function tick(){
   }
   // the clock is the truth: pull the sound back in line if the phone held it up
   if (p === 'rest' && !track.paused && !track.seeking && Math.abs(track.currentTime - (Date.now() - T.at) / 1000) > 2) track.currentTime = (Date.now() - T.at) / 1000;
-  if (armed && Date.now() - armed > 4000) armed = 0;
   paintTimer();
 }
 setInterval(tick, 500);
@@ -586,9 +567,11 @@ $('t-alt').addEventListener('click', () => {
   else if (p === 'rest') startRound(T.fold + 1);
 });
 $('t-stop').addEventListener('click', () => {
-  if (!armed){ armed = Date.now(); return paintTimer(); }
   stopTrack(); clearNote(); setTimer(null);
 });
+const menu = open => { $('t-menu').hidden = !open; $('t-more').setAttribute('aria-expanded', String(open)); };
+$('t-more').addEventListener('click', e => { e.stopPropagation(); menu($('t-menu').hidden); });
+document.addEventListener('click', () => menu(false));
 $('t-sound').addEventListener('click', playTrack);
 $('t-back').addEventListener('click', () => { location.hash = from; });
 
