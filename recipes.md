@@ -101,11 +101,15 @@
    1. Mix the starter, water, and salt.
    2. Mix in the flour.
 2. Stretch and fold
-   1. Rest for 30 minutes.
+   1. Proof at 80°F for 30 minutes.
+      1. To get 80°F: turn the oven on 'warming' for up to 1 minute, until it reads 80°F. Turn it off, then turn the oven light on.
+      2. Keep the dough out while the oven is on.
    2. Stretch and fold in the bowl.
    3. Repeat 3 more times.
+      1. If the oven is under 75°F after the 2nd fold, rewarm it to 80°F.
 3. Bulk proof
-   1. Proof until increased in volume by 50%.
+   1. Rewarm the oven to 80°F.
+   2. Proof at 80°F until increased in volume by 50%.
 4. Cold proof
    1. Divide the dough in half.
    2. Roll one half into a ball and put it in a quart container. Cover with a towel.
@@ -141,11 +145,14 @@
    3. Add the dry ingredients to the wet. Mix until combined.
 2. Stretch and fold
    1. Proof at 80°F for 30 minutes.
-      1. To get 80°F: turn the oven on 'warming' for 1 minute, then turn the oven light on.
+      1. To get 80°F: turn the oven on 'warming' for up to 1 minute, until it reads 80°F. Turn it off, then turn the oven light on.
+      2. Keep the dough out while the oven is on.
    2. Stretch and fold.
    3. Repeat 3 more times.
+      1. If the oven is under 75°F after the 2nd fold, rewarm it to 80°F.
 3. Bulk proof
-   1. Proof at 80°F until doubled in volume, roughly 6+ hours.
+   1. Rewarm the oven to 80°F.
+   2. Proof at 80°F until doubled in volume, roughly 6+ hours.
 4. Shape
    1. Turn the dough out of the bowl.
    2. Stretch, fold, and round it out.
