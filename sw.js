@@ -1,7 +1,7 @@
 // Recipe box service worker: works offline, pulls fresh copies when online.
-const CACHE = 'recipe-box-v2';
+const CACHE = 'recipe-box-v3';
 const FILES = [
-  './', 'index.html', 'recipes.md', 'manifest.webmanifest',
+  './', 'index.html', 'recipes.md', 'fold-timer.webm', 'manifest.webmanifest',
   'fonts/ah-400.woff2', 'fonts/ah-700.woff2', 'fonts/ah-400i.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/icon.svg'
 ];
@@ -33,5 +33,17 @@ self.addEventListener('fetch', e => {
     const hit = await cache.match(key, { ignoreSearch: true });
     if (hit) { net.catch(() => {}); return hit; }
     return net;
+  })());
+});
+
+// Tapping the fold alert opens the timer.
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil((async () => {
+    const url = new URL('./' + (e.notification.data || ''), self.registration.scope).href;
+    const [win] = await self.clients.matchAll({ type: 'window' });
+    if (!win) return self.clients.openWindow(url);
+    await win.focus();
+    return win.navigate(url).catch(() => {});
   })());
 });
