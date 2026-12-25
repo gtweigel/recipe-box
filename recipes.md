@@ -55,17 +55,17 @@
 **Ingredients**
 - 2½ cups (590g) warm water
 - 2 tsp honey
-- 1 packet active yeast (2¼ tsp)
 - 625g flour
 - 17g salt
+- 1 packet instant yeast (2¼ tsp)
 - Olive oil
 - Butter, for the pan
 - Spices, to taste
 
 **Directions**
 1. Make dough
-   1. Whisk the water, honey, and yeast in a large bowl. Let sit for 10 minutes.
-   2. Sift in the flour, add the salt, and mix into a shaggy dough.
+   1. Whisk the water and honey in a large bowl.
+   2. Sift in the flour, add the salt and yeast, and mix into a shaggy dough.
 2. First rise
    1. Pour olive oil over the dough and cover.
    2. Let rise until doubled in size, 2+ hours.
@@ -281,8 +281,6 @@
 **Directions**
 1. Make dough
    1. Whisk the flour, sugar, salt, and yeast in a large bowl.
-      1. If using active dry yeast, leave it out here. Warm the milk alone to 110°F, whisk in the yeast, and let sit for 10 minutes, until foamy.
-      2. Then melt the butter separately, let it cool until just warm, and add it with the milk and egg.
    2. Heat the milk and butter until the butter melts and it's warm to the touch (110°F).
    3. Add the milk mixture and egg to the dry ingredients. Mix with the paddle on medium until a soft dough forms.
    4. Turn out onto a lightly floured surface. Knead with floured hands for 3+ minutes.
