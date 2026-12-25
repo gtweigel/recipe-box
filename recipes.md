@@ -20,7 +20,7 @@
 
 **Sweets & treats:** Chia Jam · Maple Pecan Bars | GF · Nut Butter Balls · Olive Oil Brownies · Peanut Butter Protein Bars | GF
 
-**Savory:** Baked Feta Pasta · Beef Stew · Carrot & Red Lentil Soup · Coconut Tandoori Chicken · White Bean & Bacon Pasta
+**Savory:** Baked Feta Pasta · Beef Stew · Carrot & Red Lentil Soup · Coconut Tandoori Chicken · Red Wine Braised Beef · White Bean & Bacon Pasta
 
 ---
 
@@ -1009,6 +1009,36 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
 4. Check that the thickest piece reads 165°F.
    1. If under 165°F, keep cooking and check again.
 5. Shred the chicken.
+
+## Red Wine Braised Beef
+
+**Ingredients**
+- 3 lb center cut chuck roast, cut into 1" or smaller cubes
+- 1¾ tsp salt
+- ¼ cup avocado oil (3 Tbsp beef, 1 Tbsp vegetables)
+- 2 carrots, cut into small cubes
+- 1 onion, cut into small cubes
+- 2 stalks celery, cut into small cubes
+- 1 leek, rinsed well and cut into small cubes
+- 1½ bottles (about 4¾ cups) bold red wine
+- 4 cups low-sodium beef or chicken broth
+- 3 thyme sprigs
+
+**Directions**
+1. Pat the beef dry and season it all over with the salt.
+2. Heat 3 Tbsp of the oil in a Dutch oven over medium-high heat.
+3. Sear the beef in 3-4 batches, about 2 minutes per side on 2 sides. Move it to a plate.
+   1. Wipe out any burnt bits.
+4. Add the last 1 Tbsp oil, carrots, onion, celery, and leek. Cook over medium heat until browned, about 10 minutes.
+5. Preheat the oven to 275°F.
+6. Add half the wine and simmer until nearly gone. Repeat with the other half, about 30 minutes total.
+7. Add the broth and the beef with its juices. Bring to a simmer, then add the thyme.
+8. Cover and braise in the oven for 1 hour, until fork-tender.
+   1. If still chewy, cover and check every 20 minutes.
+9. Scoop the beef onto a plate. Remove the thyme and skim off the fat.
+10. Simmer the liquid until it's like gravy, then return the beef to the pot.
+
+Source: https://magnolia.com/blogs/recipe/red-wine-braised-short-ribs
 
 ## White Bean & Bacon Pasta
 
