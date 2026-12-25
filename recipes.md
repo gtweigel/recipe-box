@@ -295,7 +295,7 @@
    5. Cut into 10-12 even rolls. Arrange in a lightly greased 9" or 10" pan.
 3. Overnight proof
    1. Cover with plastic wrap and refrigerate overnight.
-   2. The next day, let the rolls sit at room temp, covered, for 1 hour.
+   2. The next day, let the rolls sit at room temp, covered, for 1-2 hours, until puffy.
 4. Bake
    1. Preheat the oven to 375°F.
    2. Bake for 25+ minutes, until lightly browned.
