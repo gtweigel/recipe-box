@@ -261,9 +261,9 @@
 - 2¾ cups (330g) flour
 - ¼ cup (50g) sugar
 - ½ tsp salt
+- 1 packet instant yeast (2¼ tsp)
 - ¾ cup (170g) milk
 - 3 Tbsp (45g) butter
-- 2¼ tsp yeast
 - 1 egg
 
 **Filling**
@@ -280,12 +280,13 @@
 
 **Directions**
 1. Make dough
-   1. Whisk the flour, sugar, and salt in a large bowl.
+   1. Whisk the flour, sugar, salt, and yeast in a large bowl.
+      1. If using active dry yeast, leave it out here. Warm the milk alone to 110°F, whisk in the yeast, and let sit for 10 minutes, until foamy.
+      2. Then melt the butter separately, let it cool until just warm, and add it with the milk and egg.
    2. Heat the milk and butter until the butter melts and it's warm to the touch (110°F).
-   3. Whisk in the yeast until dissolved. Let sit for 10 minutes.
-   4. Add the milk mixture and egg to the dry ingredients. Mix with the paddle on medium until a soft dough forms.
-   5. Turn out onto a lightly floured surface. Knead with floured hands for 3+ minutes.
-   6. Place in a lightly greased bowl, cover loosely, and rest for 10 minutes.
+   3. Add the milk mixture and egg to the dry ingredients. Mix with the paddle on medium until a soft dough forms.
+   4. Turn out onto a lightly floured surface. Knead with floured hands for 3+ minutes.
+   5. Place in a lightly greased bowl, cover loosely, and rest for 10 minutes.
 2. Fill and shape
    1. Roll the dough into a 14x8" rectangle.
    2. Spread the soft butter over the dough.
