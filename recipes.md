@@ -273,10 +273,10 @@
 - 1+ cup (115g+) chopped nuts
 
 **Cream Cheese Icing**
-- 2 oz (60g) cream cheese, room temp
-- 1 Tbsp (15g) butter, room temp
-- ⅓ cup (40g) powdered sugar
-- 1 tsp vanilla extract
+- 3 oz (85g) cream cheese, room temp
+- 1½ Tbsp (22g) butter, room temp
+- ½ cup (60g) powdered sugar
+- 1½ tsp vanilla extract
 
 **Directions**
 1. Make dough
