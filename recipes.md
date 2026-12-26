@@ -1036,8 +1036,6 @@ Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cooki
    1. If still chewy, cover and check every 20 minutes.
 9. Skim off the fat.
 
-Source: https://magnolia.com/blogs/recipe/red-wine-braised-short-ribs
-
 ## White Bean & Bacon Pasta
 
 **Ingredients**
