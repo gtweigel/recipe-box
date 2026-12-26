@@ -614,8 +614,6 @@
 9. Bake for 15-17 minutes.
 10. Cool completely on the pan.
 
-Source: https://cooking.nytimes.com/recipes/1026302-lemon-turmeric-crinkle-cookies
-
 ## Mint Chocolate Crinkle Cookies
 
 **Ingredients**
