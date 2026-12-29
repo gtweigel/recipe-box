@@ -39,7 +39,8 @@ The app depends on this format:
 
 ## Traps
 
-- `main` is the live branch. Start new work from it and open pull requests against it. Until December 2026 the live branch was `claude/project-thread-ymwppe`, so don't use that one.
+- The live branch is whichever one GitHub shows as the default. Check it before you start, and open pull requests against it. As of December 2026 that's `claude/project-thread-ymwppe`. It looks like a leftover, but the app runs from it, so never delete it.
+- A branch called `main` also exists, but the app doesn't publish from it unless it has become the default.
 - Never rename the live branch on GitHub. That takes the site down until its publishing branch is set again under Settings > Pages.
 - Edits to `recipes.md` or `index.html` reach phones the next time the app opens online. You don't need to change `CACHE` in `sw.js` for them.
 - If you add, rename, or remove an app file, update `FILES` in `sw.js` and raise the `CACHE` version. One missing file in that list stops new versions from installing.
