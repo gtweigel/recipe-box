@@ -25,7 +25,6 @@
   --line:light-dark(#e8e3dc,#2d2925);
   --soft:light-dark(#f6f2ec,#1f1c19);
   --acc:light-dark(#b4470f,#ff9b5e);
-  --now:light-dark(#fdf0e6,#2a1d14);
   --pad:max(18px,env(safe-area-inset-left,0px));
 }
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -63,6 +62,8 @@ section.cat{padding-top:36px}
 .spacer{flex:1}
 .seg{display:flex;background:var(--soft);border-radius:10px;padding:3px}
 .seg button{border:0;background:none;padding:6px 12px;border-radius:8px;font-size:15px;min-height:38px;color:var(--mute)}
+.seg button{position:relative}
+.seg button::after{content:"";position:absolute;inset:-5px 0} /* 48px tap area, same look */
 .seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgb(0 0 0 / .12)}
 .head{padding:32px 0 8px}
 .head .kicker{color:var(--mute);font-size:15px;letter-spacing:.04em;margin:0 0 8px}
@@ -85,12 +86,6 @@ section.cat h2{padding-top:0}
 .ing,.steps{list-style:none;margin:0;padding:0}
 .ing li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
 .tick{flex:none;align-self:flex-start;position:relative;display:grid;place-items:center;padding:0;border:2px solid var(--line);border-radius:50%;background:none;color:var(--acc);font-weight:700;line-height:1}
-.tick::after{content:"";position:absolute;inset:-9px}
-.tick svg{width:15px;height:15px}
-.tick[aria-checked=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
-.ing .tick{width:26px;height:26px;margin-top:1px;color:transparent}
-.ing .tick[aria-checked=true]{color:var(--bg)}
-#reset.off{visibility:hidden}
 .ing .amt{flex:0 0 5.6em;font-weight:700}
 .ing .nm{flex:1}
 .steps li{display:flex;gap:12px;padding:4px 0 6px;line-height:1.55}
@@ -100,12 +95,8 @@ section.cat h2{padding-top:0}
 .steps li.d1{padding-left:42px}
 .steps li.d2{padding-left:78px}
 .steps li.d1 .n,.steps li.d2 .n{width:24px;height:auto;font-size:13px;font-weight:400;color:var(--mute);margin-top:1px}
-.steps li.d1 .n[aria-checked=true],.steps li.d2 .n[aria-checked=true]{color:var(--bg)}
 .steps b{font-weight:700}
 .steps .if{font-style:italic}
-.steps li.now{background:var(--now)}
-.done{opacity:.38}
-.ing li.done .nm,.ing li.done .amt{text-decoration:line-through;text-decoration-thickness:1px}
 .src{margin-top:26px;font-size:15px;color:var(--mute)}
 .src a{color:var(--acc);overflow-wrap:anywhere}
 #msg{padding:40px 0;color:var(--mute)}
@@ -224,6 +215,10 @@ const CUP = [
   [/maple syrup|syrup/i, 312], [/honey/i, 336],
   [/olive oil/i, 216], [/\boil\b/i, 200],
   [/heavy cream|half-and-half|milk/i, 227], [/water|lemon juice/i, 236],
+  // King Arthur chart and USDA household weights
+  [/broth/i, 241], [/\bred wine$/i, 235], [/tomato paste/i, 232], [/\bjam$/i, 340], [/pesto/i, 224], [/\bfeta$/i, 113],
+  [/red lentils/i, 192], [/frozen peas/i, 134], [/mango/i, 165], [/spinach/i, 30], [/chopped parsley/i, 60],
+  [/sliced (carrots|celery)/i, 120],
 ];
 const isButter = s => /\bbutter\b/i.test(s) && !/(peanut|nut|almond) butter/i.test(s);
 const roundG = g => g >= 20 ? Math.round(g / 5) * 5 : Math.round(g);
@@ -289,15 +284,9 @@ function stepHTML(t){
 }
 
 /* ---------- state ---------- */
-let CATS = [], ALL = [], cur = null, undo = null, undoT = 0;
+let CATS = [], ALL = [], cur = null;
 const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>';
 let grams = store.get('rb.grams', false);
-const TICK_TTL = 18 * 3600e3;
-function ticks(id){
-  const t = store.get('rb.t.' + id, null);
-  return t && Date.now() - t.at < TICK_TTL ? t : { at: Date.now(), i: [], s: [] };
-}
-function saveTicks(id, t){ t.at = Date.now(); store.set('rb.t.' + id, t); }
 
 /* ---------- home ---------- */
 function renderHome(){
@@ -320,7 +309,7 @@ function renderHome(){
 
 /* ---------- recipe ---------- */
 function renderRecipe(){
-  const r = cur, t = ticks(r.id);
+  const r = cur;
   $('r-cat').textContent = r.cat;
   $('r-title').textContent = r.title;
   document.title = r.title;
@@ -330,7 +319,6 @@ function renderRecipe(){
     const x = ingredient(it, grams);
     return `<li><span class="amt">${x.amt}</span><span class="nm">${x.nm}</span></li>`;
   }).join('') + '</ul>').join('');
-  let s = 0, nowSet = false;
   $('r-dir').innerHTML = r.dir.map(g => (g.name ? `<h3>${esc(g.name)}</h3>` : '') + '<ul class="steps">' + g.steps.map(st => {
     const cls = st.d ? 'd' + st.d : 'top';
     const n = st.d ? (st.n ? st.n + '.' : '•') : st.n + '.';
@@ -339,16 +327,6 @@ function renderRecipe(){
   const src = $('r-src');
   if (r.src && /^https:\/\//.test(r.src)){ src.hidden = false; src.innerHTML = 'Source: <a href="' + esc(r.src) + '" target="_blank" rel="noopener">' + esc(r.src.replace(/^https:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }
   else src.hidden = true;
-}
-
-
-function toggle(el){
-  const t = ticks(cur.id);
-  if (el.dataset.i != null){ const i = +el.dataset.i; t.i = t.i.includes(i) ? t.i.filter(x => x !== i) : [...t.i, i]; }
-  else { const i = +el.dataset.s; t.s = t.s.includes(i) ? t.s.filter(x => x !== i) : [...t.s, i]; }
-  saveTicks(cur.id, t); undo = null; renderRecipe();
-  const k = el.dataset.i != null ? `li[data-i="${el.dataset.i}"] .tick` : `li[data-s="${el.dataset.s}"] .tick`;
-  if (document.activeElement === document.body) document.querySelector('#recipe ' + k)?.focus({ preventScroll: true });
 }
 
 /* ---------- share as plain text ---------- */
